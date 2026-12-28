@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 56" fill="none" role="img" aria-label="Emerald Arc Creative">
+  <title>Emerald Arc Creative</title>
+  <!-- Replace this file with the light-on-dark variant of logo_emerald_arc_with_word_mark.svg -->
+  <path d="M6 42C6 25.431 19.431 12 36 12H46V20H36C23.85 20 14 29.85 14 42V48H6V42Z" fill="#E9E7DE"/>
+  <path d="M20 42C20 33.163 27.163 26 36 26H46V33H36C31.029 33 27 37.029 27 42V48H20V42Z" fill="#B9D6B8"/>
+  <path d="M34 42L46 36V48H34V42Z" fill="#C5A46D"/>
+  <text x="62" y="34" fill="#E9E7DE" font-family="General Sans, Plus Jakarta Sans, Inter, sans-serif" font-size="22" font-weight="600" letter-spacing="-0.03em">Emerald Arc</text>
+  <text x="63" y="47" fill="#B9D6B8" font-family="Inter, sans-serif" font-size="9.5" font-weight="500" letter-spacing="0.22em">CREATIVE</text>
+</svg>

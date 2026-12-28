@@ -1,0 +1,6 @@
+{
+  "name": "Emerald Arc Creative",
+  "description": "Full-service digital creative agency combining strategy, design, and engineering across brand identity, web development, UI/UX design, digital marketing, and motion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Emerald Arc mark">
+  <title>Emerald Arc mark</title>
+  <!-- Replace this file with the official supplied logo_emerald_arc.svg -->
+  <path d="M12 46C12 29.431 25.431 16 42 16H52V24H42C29.85 24 20 33.85 20 46V52H12V46Z" fill="#102A25"/>
+  <path d="M26 46C26 37.163 33.163 30 42 30H52V37H42C37.029 37 33 41.029 33 46V52H26V46Z" fill="#102A25" fill-opacity="0.72"/>
+  <path d="M40 46L52 40V52H40V46Z" fill="#C5A46D"/>
+</svg>
