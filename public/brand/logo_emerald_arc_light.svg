@@ -1,7 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Emerald Arc mark light">
-  <title>Emerald Arc mark</title>
-  <!-- Replace this file with the light-background variant of the official logo_emerald_arc.svg -->
-  <path d="M12 46C12 29.431 25.431 16 42 16H52V24H42C29.85 24 20 33.85 20 46V52H12V46Z" fill="#E9E7DE"/>
-  <path d="M26 46C26 37.163 33.163 30 42 30H52V37H42C37.029 37 33 41.029 33 46V52H26V46Z" fill="#B9D6B8"/>
-  <path d="M40 46L52 40V52H40V46Z" fill="#C5A46D"/>
+<svg width="227" height="100" viewBox="0 0 227 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0H106.514L92.3124 24.5802H0V0ZM0 37.6897H84.6652L70.4633 62.2699H0V37.6897ZM0 75.3794H62.8161L48.6142 99.9596H0V75.3794Z" fill="#E9E7DE"/>
+<path d="M111.977 22.3953C120.716 7.46511 132.369 0 146.935 0C161.501 0 172.426 6.37265 179.709 19.118L226.684 99.9596H189.541L161.137 50.7991C150.212 32.2274 130.548 19.6642 111.977 22.3953Z" fill="#E9E7DE"/>
+<path d="M67.186 99.9596L98.8672 45.3368C114.162 38.2359 132.187 38.7821 145.843 49.1604C139.288 50.2529 132.733 54.6227 127.271 60.085L104.329 99.9596H67.186Z" fill="#E9E7DE"/>
 </svg>

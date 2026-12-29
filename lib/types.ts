@@ -25,6 +25,9 @@ export interface ServiceDivision {
   headline: string;
   shortDescription: string;
   intro: string;
+  problemTitle?: string;
+  problemStatement?: string;
+  ctaLabel?: string;
   outcomes: string[];
   deliverables: ServiceDeliverable[];
   processHighlights: { step: string; title: string; detail: string }[];
@@ -64,6 +67,8 @@ export interface ProcessStage {
   title: string;
   durationNote: string;
   summary: string;
+  whatWeDo: string;
+  whatYouDo: string;
   details: string[];
   outputs: string[];
 }

@@ -6,9 +6,9 @@ import { CtaBand, PageHero } from '@/components/editorial-blocks';
 import { InsightsExplorer } from '@/components/insights-explorer';
 
 export const metadata: Metadata = buildMetadata({
-  title: 'Insights — Emerald Arc Creative',
+  title: 'Branding, Web Design & Marketing Insights | Emerald Arc',
   description:
-    'Editorial notes on brand strategy, web architecture, UI/UX restraint, and running clearer creative projects.',
+    'Practical guidance on branding, websites, UI/UX and digital marketing for growing businesses.',
   path: '/insights',
 });
 
@@ -33,16 +33,16 @@ export default async function InsightsPage() {
       />
 
       <PageHero
-        eyebrow="Journal & perspectives"
-        title="Practical thinking on brand, design, and engineering."
-        description="Concise notes written for founders, marketing leads, and creative teams navigating identity refreshes, web rebuilds, and multi-discipline launches."
+        eyebrow="Insights"
+        title="Practical ideas for building your digital presence"
+        description="Clear guidance for business owners, without the jargon."
         breadcrumbs={[
           { label: 'Home', href: '/' },
           { label: 'Insights' },
         ]}
       />
 
-      <section className="bg-[#E9E7DE] py-16 md:py-24">
+      <section className="bg-[#E9E7DE] py-12 md:py-24 dark:bg-[#091916]">
         <div className="ea-container">
           <InsightsExplorer articles={articles} />
         </div>

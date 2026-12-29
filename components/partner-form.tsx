@@ -177,8 +177,8 @@ export function PartnerForm() {
                 className={cn(
                   'flex min-h-[46px] items-center justify-between gap-3 border px-3.5 py-2.5 text-left text-xs transition-colors',
                   active
-                    ? 'border-[#102A25] bg-[#102A25] font-medium text-[#E9E7DE]'
-                    : 'border-[#102A25]/24 text-[#102A25] hover:border-[#102A25]'
+                    ? 'border-[#102A25] bg-[#102A25] font-medium text-[#E9E7DE] dark:border-[#B9D6B8] dark:bg-[#173A33] dark:text-[#E9E7DE]'
+                    : 'border-[#102A25]/24 text-[#102A25] hover:border-[#102A25] dark:border-[#E9E7DE]/20 dark:text-[#E9E7DE] dark:hover:border-[#B9D6B8]'
                 )}
               >
                 <span>{item}</span>
@@ -225,17 +225,17 @@ export function PartnerForm() {
       </div>
 
       <div>
-        <label className="flex cursor-pointer items-start gap-3 text-sm leading-relaxed text-[#202923]">
+        <label className="flex cursor-pointer items-start gap-3 text-sm leading-relaxed text-[#202923] dark:text-[#E9E7DE]/84">
           <input
             type="checkbox"
             checked={consent}
             onChange={(e) => setConsent(e.target.checked)}
-            className="mt-1 h-4 w-4 shrink-0 accent-[#102A25]"
+            className="mt-1 h-4 w-4 shrink-0 accent-[#102A25] dark:accent-[#B9D6B8]"
           />
           <span>
             I agree to Emerald Arc Creative responding regarding a partnership
             in line with the{' '}
-            <Link href="/privacy" className="underline underline-offset-4">
+            <Link href="/privacy" className="underline underline-offset-4 hover:text-[#102A25] dark:hover:text-[#B9D6B8]">
               Privacy Policy
             </Link>
             .
@@ -247,7 +247,7 @@ export function PartnerForm() {
       <button
         type="submit"
         disabled={submitting}
-        className="inline-flex min-h-[48px] items-center justify-center gap-2.5 bg-[#102A25] px-7 text-sm font-medium text-[#E9E7DE] hover:bg-[#1B3D36] disabled:opacity-60"
+        className="inline-flex min-h-[48px] w-full items-center justify-center gap-2.5 bg-[#102A25] px-7 text-sm font-medium text-[#E9E7DE] transition-colors hover:bg-[#1B3D36] disabled:opacity-60 sm:w-auto dark:bg-[#E9E7DE] dark:text-[#102A25] dark:hover:bg-[#B9D6B8]"
       >
         {submitting ? (
           <>
@@ -256,7 +256,7 @@ export function PartnerForm() {
           </>
         ) : (
           <>
-            <span>Submit partnership enquiry</span>
+            <span>Discuss a partnership</span>
             <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </>
         )}

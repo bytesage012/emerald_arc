@@ -1,16 +1,16 @@
 export const SITE_CONFIG = {
   name: 'Emerald Arc Creative',
   shortName: 'Emerald Arc',
-  tagline: 'Strategy, design, and engineering under one roof.',
+  tagline: 'Ideas deserve exceptional execution.',
   description:
-    'A full-service digital creative agency combining brand identity, web development, UI/UX design, digital marketing, and motion production.',
+    'Branding, websites, UI/UX, marketing and motion from one creative agency in Nigeria, serving businesses locally and worldwide.',
   siteUrl: (
     process.env.NEXT_PUBLIC_SITE_URL ||
     process.env.APP_URL ||
-    'https://emeraldarccreative.com'
+    'https://emeraldarc.digital'
   ).replace(/\/$/, ''),
   contactEmail:
-    process.env.NEXT_PUBLIC_CONTACT_EMAIL || 'hello@emeraldarccreative.com',
+    process.env.NEXT_PUBLIC_CONTACT_EMAIL || 'hello@emeraldarc.digital',
   whatsappNumber: (process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || '').trim(),
   plausibleDomain: (process.env.NEXT_PUBLIC_PLAUSIBLE_DOMAIN || '').trim(),
   assets: {
@@ -20,8 +20,18 @@ export const SITE_CONFIG = {
     logoWordmarkLight: '/brand/logo_emerald_arc_with_word_mark_light.svg',
   },
   placeholders: {
-    studioLocation: '[City / Region — configure in lib/config.ts]',
-    companyRegistration: '[Company registration details — configure in lib/config.ts]',
+    studioLocation: '[city], Nigeria',
+    businessHours: '[hours and time zone]',
+    whatsappDisplay: '[number]',
+    companyRegistration: '[Registered or trading name], [address]',
+    legalUpdated: '[date]',
+    privacyEmail: '[privacy email]',
+    governingLaw: '[Governing law]',
+    dataRetention: '[Retention period for enquiries, applications and client records]',
+    serviceProviders: '[hosting, email, analytics, CRM]',
+    founderName: '[Name]',
+    founderBio:
+      '[Two or three true sentences about your background, what you do on projects and why you started the agency.]',
     socialLinks: {
       linkedin: '',
       instagram: '',
@@ -53,35 +63,35 @@ export const SERVICE_NAV_ITEMS: ServiceNavItem[] = [
     division: 'Arc Identity',
     title: 'Brand Identity & Graphic Design',
     href: '/services/brand-identity',
-    summary: 'Visual systems, logos, typography, and print guidelines.',
+    summary: 'Brand strategy, logo design, identity systems, guidelines, and print.',
   },
   {
     number: '02',
     division: 'Arc Digital',
     title: 'Web & Software Development',
     href: '/services/web-development',
-    summary: 'Fast, maintainable websites, web apps, and CMS builds.',
+    summary: 'Responsive websites, e-commerce stores, web apps, and SaaS MVPs.',
   },
   {
     number: '03',
     division: 'Arc Experience',
     title: 'UI/UX Design',
     href: '/services/ui-ux-design',
-    summary: 'Research-informed interfaces, wireframes, and design systems.',
+    summary: 'User journeys, wireframes, prototypes, interfaces, and design systems.',
   },
   {
     number: '04',
     division: 'Arc Marketing',
     title: 'Digital Marketing & Social',
     href: '/services/digital-marketing',
-    summary: 'Search visibility, content strategy, and campaign execution.',
+    summary: 'Social media management, SEO, content planning, and campaigns.',
   },
   {
     number: '05',
     division: 'Arc Motion',
     title: 'Video, Content & Motion',
     href: '/services/content-motion',
-    summary: 'Brand films, product edits, and refined motion graphics.',
+    summary: 'Short-form and YouTube editing, explainers, podcasts, and motion.',
   },
 ];
 
@@ -90,19 +100,19 @@ export const PRIMARY_NAV = [
   { label: 'Work', href: '/work', hasDropdown: false },
   { label: 'Process', href: '/process', hasDropdown: false },
   { label: 'About', href: '/about', hasDropdown: false },
-  { label: 'Insights', href: '/insights', hasDropdown: false },
+  { label: 'Contact', href: '/contact', hasDropdown: false },
 ] as const;
 
 export const SECONDARY_NAV = [
   { label: 'Packages', href: '/packages' },
   { label: 'Partners', href: '/partners' },
-  { label: 'Join Us', href: '/join' },
+  { label: 'Insights', href: '/insights' },
+  { label: 'Join our network', href: '/join' },
   { label: 'Shop', href: '/shop' },
-  { label: 'Contact', href: '/contact' },
 ] as const;
 
 export const LEGAL_NAV = [
   { label: 'Privacy Policy', href: '/privacy' },
-  { label: 'Terms of Service', href: '/terms' },
+  { label: 'Terms of Use', href: '/terms' },
   { label: 'Cookie Policy', href: '/cookies' },
 ] as const;

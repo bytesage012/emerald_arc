@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @import "tw-animate-css";
+@custom-variant dark (&:where(.dark, .dark *));
 
 :root {
   /* Official Emerald Arc Brand Palette */
@@ -26,12 +27,22 @@
   --ea-ink-on-dark: #e9e7de;
   --ea-ink-muted-dark: rgba(233, 231, 222, 0.78);
 
+  /* Active Theme Canvas Tokens */
+  --ea-canvas: #e9e7de;
+  --ea-canvas-body: #202923;
+
   /* Motion Timing */
   --ea-ease: cubic-bezier(0.16, 1, 0.3, 1);
 
   /* Typography */
   --font-display: "General Sans", var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
   --font-body: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+.dark {
+  --ea-canvas: #091916;
+  --ea-canvas-body: #e9e7de;
+  color-scheme: dark;
 }
 
 @theme inline {
@@ -50,8 +61,8 @@
 
 html {
   scroll-behavior: smooth;
-  background-color: var(--ea-ivory);
-  color: var(--ea-ink-body-light);
+  background-color: var(--ea-canvas);
+  color: var(--ea-canvas-body);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -70,11 +81,12 @@ html {
 
 body {
   font-family: var(--font-body);
-  background-color: var(--ea-ivory);
-  color: var(--ea-ink-body-light);
+  background-color: var(--ea-canvas);
+  color: var(--ea-canvas-body);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
+  transition: background-color 240ms var(--ea-ease), color 240ms var(--ea-ease);
 }
 
 h1,
@@ -92,14 +104,21 @@ h4,
   outline-offset: 3px;
 }
 
-/* Subtle editorial grid container */
+/* Fluid editorial grid container with tighter mobile padding */
 .ea-container {
   width: 100%;
   max-width: 1248px;
   margin-left: auto;
   margin-right: auto;
-  padding-left: 1.5rem;
-  padding-right: 1.5rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+@media (min-width: 480px) {
+  .ea-container {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
 }
 
 @media (min-width: 768px) {
@@ -162,6 +181,24 @@ h4,
     transparent 1px
   );
   background-size: 96px 100%;
+}
+
+.dark .ea-arc-grid-light {
+  background-image: linear-gradient(
+    to right,
+    rgba(233, 231, 222, 0.04) 1px,
+    transparent 1px
+  );
+}
+
+/* Clean hidden scrollbar for mobile horizontal filter strips */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }
 
 /* Tabular numerals for editorial numbering & specs */

@@ -41,7 +41,7 @@ export function BrandLogo({
       height={height}
       priority={priority}
       referrerPolicy="no-referrer"
-      className={`h-9 w-auto shrink-0 select-none ${className}`}
+      className={`h-7 w-auto shrink-0 select-none sm:h-8 lg:h-9 ${className}`}
     />
   );
 }

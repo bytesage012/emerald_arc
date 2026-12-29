@@ -111,16 +111,16 @@ export function ShopNotifyForm() {
       </div>
 
       <div>
-        <label className="flex cursor-pointer items-start gap-3 text-xs leading-relaxed text-[#202923]">
+        <label className="flex cursor-pointer items-start gap-3 text-xs leading-relaxed text-[#202923] dark:text-[#E9E7DE]/82">
           <input
             type="checkbox"
             checked={consent}
             onChange={(e) => setConsent(e.target.checked)}
-            className="mt-0.5 h-4 w-4 shrink-0 accent-[#102A25]"
+            className="mt-0.5 h-4 w-4 shrink-0 accent-[#102A25] dark:accent-[#B9D6B8]"
           />
           <span>
             Send me a single email when the Emerald Arc Shop opens. See our{' '}
-            <Link href="/privacy" className="underline underline-offset-4">
+            <Link href="/privacy" className="underline underline-offset-4 hover:text-[#102A25] dark:hover:text-[#B9D6B8]">
               Privacy Policy
             </Link>
             .
@@ -132,7 +132,7 @@ export function ShopNotifyForm() {
       <button
         type="submit"
         disabled={submitting}
-        className="inline-flex min-h-[46px] items-center justify-center gap-2 bg-[#102A25] px-6 text-sm font-medium text-[#E9E7DE] hover:bg-[#1B3D36] disabled:opacity-60"
+        className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 bg-[#102A25] px-6 text-sm font-medium text-[#E9E7DE] transition-colors hover:bg-[#1B3D36] disabled:opacity-60 sm:w-auto dark:bg-[#E9E7DE] dark:text-[#102A25] dark:hover:bg-[#B9D6B8]"
       >
         {submitting ? (
           <>
@@ -141,7 +141,7 @@ export function ShopNotifyForm() {
           </>
         ) : (
           <>
-            <span>Notify me at launch</span>
+            <span>Tell me when they launch</span>
             <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </>
         )}

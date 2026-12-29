@@ -23,6 +23,8 @@ export function JoinForm() {
   const [location, setLocation] = useState('');
   const [portfolioUrl, setPortfolioUrl] = useState('');
   const [availability, setAvailability] = useState('');
+  const [skills, setSkills] = useState('');
+  const [rates, setRates] = useState('');
   const [introduction, setIntroduction] = useState('');
   const [consent, setConsent] = useState(false);
   const [website, setWebsite] = useState('');
@@ -30,7 +32,7 @@ export function JoinForm() {
   const [submitting, setSubmitting] = useState(false);
   const [apiStatus, setApiStatus] = useState<FormApiStatus | null>(null);
 
-  const summaryText = `FREELANCER APPLICATION\nName: ${fullName}\nEmail: ${email}\nDiscipline: ${discipline}\nLocation/TZ: ${location}\nPortfolio: ${portfolioUrl}\nAvailability: ${availability}\n\nIntroduction:\n${introduction}`;
+  const summaryText = `FREELANCER APPLICATION\nName: ${fullName}\nEmail: ${email}\nDiscipline: ${discipline}\nLocation/TZ: ${location}\nPortfolio: ${portfolioUrl}\nSkills: ${skills || '—'}\nRates: ${rates || '—'}\nAvailability: ${availability}\n\nIntroduction:\n${introduction}`;
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -43,6 +45,8 @@ export function JoinForm() {
       location,
       portfolioUrl,
       availability,
+      skills,
+      rates,
       introduction,
       consent,
       website,
@@ -192,6 +196,31 @@ export function JoinForm() {
         </div>
       </div>
 
+      <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
+        <div>
+          <FieldLabel htmlFor="join-skills">Skills &amp; tools (optional)</FieldLabel>
+          <input
+            id="join-skills"
+            type="text"
+            value={skills}
+            onChange={(e) => setSkills(e.target.value)}
+            className={inputBaseClasses(false)}
+            placeholder="e.g. Figma, Next.js, Tailwind, After Effects"
+          />
+        </div>
+        <div>
+          <FieldLabel htmlFor="join-rates">Typical rates (optional)</FieldLabel>
+          <input
+            id="join-rates"
+            type="text"
+            value={rates}
+            onChange={(e) => setRates(e.target.value)}
+            className={inputBaseClasses(false)}
+            placeholder="e.g. Day rate or project range + currency"
+          />
+        </div>
+      </div>
+
       <div>
         <FieldLabel htmlFor="join-intro" required>
           Short introduction
@@ -208,17 +237,17 @@ export function JoinForm() {
       </div>
 
       <div>
-        <label className="flex cursor-pointer items-start gap-3 text-sm leading-relaxed text-[#202923]">
+        <label className="flex cursor-pointer items-start gap-3 text-sm leading-relaxed text-[#202923] dark:text-[#E9E7DE]/84">
           <input
             type="checkbox"
             checked={consent}
             onChange={(e) => setConsent(e.target.checked)}
-            className="mt-1 h-4 w-4 shrink-0 accent-[#102A25]"
+            className="mt-1 h-4 w-4 shrink-0 accent-[#102A25] dark:accent-[#B9D6B8]"
           />
           <span>
             I consent to Emerald Arc Creative reviewing and keeping these
             details on file for relevant collaboration briefs per the{' '}
-            <Link href="/privacy" className="underline underline-offset-4">
+            <Link href="/privacy" className="underline underline-offset-4 hover:text-[#102A25] dark:hover:text-[#B9D6B8]">
               Privacy Policy
             </Link>
             .
@@ -230,7 +259,7 @@ export function JoinForm() {
       <button
         type="submit"
         disabled={submitting}
-        className="inline-flex min-h-[48px] items-center justify-center gap-2.5 bg-[#102A25] px-7 text-sm font-medium text-[#E9E7DE] hover:bg-[#1B3D36] disabled:opacity-60"
+        className="inline-flex min-h-[48px] w-full items-center justify-center gap-2.5 bg-[#102A25] px-7 text-sm font-medium text-[#E9E7DE] transition-colors hover:bg-[#1B3D36] disabled:opacity-60 sm:w-auto dark:bg-[#E9E7DE] dark:text-[#102A25] dark:hover:bg-[#B9D6B8]"
       >
         {submitting ? (
           <>
@@ -239,7 +268,7 @@ export function JoinForm() {
           </>
         ) : (
           <>
-            <span>Share your portfolio</span>
+            <span>Send application</span>
             <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </>
         )}

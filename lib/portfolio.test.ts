@@ -66,7 +66,7 @@ test('findServiceBySlug locates all five Arc divisions', () => {
 test('insight filtering and lookup return expected articles', () => {
   const categories = getInsightCategories(INSIGHT_ARTICLES);
   assert.equal(categories[0], 'All');
-  const filtered = filterInsightsByCategory(INSIGHT_ARTICLES, 'Process');
-  assert.equal(filtered.length, 1);
-  assert.ok(findInsightBySlug(INSIGHT_ARTICLES[0].slug));
+  const filtered = filterInsightsByCategory(INSIGHT_ARTICLES, 'Websites');
+  assert.ok(filtered.length >= 1);
+  assert.ok(findInsightBySlug('website-checklist-for-small-businesses'));
 });

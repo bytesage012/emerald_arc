@@ -112,11 +112,12 @@ export function CookieConsent() {
         <div
           role="region"
           aria-label="Cookie preferences"
-          className="fixed inset-x-0 bottom-0 z-40 border-t border-[#E9E7DE]/20 bg-[#102A25] text-[#E9E7DE]"
+          className="fixed inset-x-0 bottom-0 z-40 border-t border-[#E9E7DE]/20 bg-[#102A25] pb-[env(safe-area-inset-bottom)] text-[#E9E7DE] dark:bg-[#061310]"
         >
           <div className="ea-container flex flex-col gap-2 py-2.5 sm:flex-row sm:items-center sm:justify-between sm:gap-4 sm:py-3">
-            <p className="text-[11px] leading-snug text-[#E9E7DE]/88 sm:text-xs sm:max-w-xl">
-              Essential storage only until you opt in.{' '}
+            <p className="text-[11px] leading-snug text-[#E9E7DE]/88 sm:max-w-xl sm:text-xs">
+              We use essential cookies, and with your permission analytics
+              cookies to improve this site.{' '}
               <Link
                 href="/cookies"
                 className="underline underline-offset-4 hover:text-[#B9D6B8]"
@@ -127,28 +128,28 @@ export function CookieConsent() {
             <div className="flex shrink-0 items-center gap-2">
               <button
                 type="button"
-                onClick={() => {
-                  setDraftAnalytics(false);
-                  setDraftMarketing(false);
-                  setPanelOpen(true);
-                }}
-                className="min-h-[32px] whitespace-nowrap border border-[#E9E7DE]/30 px-2.5 text-[11px] font-medium text-[#E9E7DE] transition-colors hover:border-[#E9E7DE] sm:min-h-[36px] sm:px-3 sm:text-xs"
+                onClick={() => persist(true, true)}
+                className="min-h-[34px] flex-1 whitespace-nowrap bg-[#E9E7DE] px-3 text-[11px] font-medium text-[#102A25] transition-colors hover:bg-[#B9D6B8] sm:min-h-[36px] sm:flex-none sm:px-3.5 sm:text-xs"
               >
-                Customise
+                Accept
               </button>
               <button
                 type="button"
                 onClick={() => persist(false, false)}
-                className="min-h-[32px] whitespace-nowrap border border-[#E9E7DE]/30 px-2.5 text-[11px] font-medium text-[#E9E7DE] transition-colors hover:bg-[#E9E7DE]/10 sm:min-h-[36px] sm:px-3 sm:text-xs"
+                className="min-h-[34px] flex-1 whitespace-nowrap border border-[#E9E7DE]/30 px-2.5 text-[11px] font-medium text-[#E9E7DE] transition-colors hover:bg-[#E9E7DE]/10 sm:min-h-[36px] sm:flex-none sm:px-3 sm:text-xs"
               >
                 Reject
               </button>
               <button
                 type="button"
-                onClick={() => persist(true, true)}
-                className="min-h-[32px] whitespace-nowrap bg-[#E9E7DE] px-3 text-[11px] font-medium text-[#102A25] transition-colors hover:bg-[#B9D6B8] sm:min-h-[36px] sm:px-3.5 sm:text-xs"
+                onClick={() => {
+                  setDraftAnalytics(false);
+                  setDraftMarketing(false);
+                  setPanelOpen(true);
+                }}
+                className="min-h-[34px] flex-1 whitespace-nowrap border border-[#E9E7DE]/30 px-2.5 text-[11px] font-medium text-[#E9E7DE] transition-colors hover:border-[#E9E7DE] sm:min-h-[36px] sm:flex-none sm:px-3 sm:text-xs"
               >
-                Accept all
+                Settings
               </button>
             </div>
           </div>
@@ -162,16 +163,16 @@ export function CookieConsent() {
           aria-modal="true"
           aria-labelledby="cookie-dialog-title"
         >
-          <div className="w-full max-w-lg border border-[#102A25]/20 bg-[#E9E7DE] p-6 text-[#202923] md:p-8">
-            <div className="flex items-start justify-between gap-4 border-b border-[#102A25]/15 pb-4">
+          <div className="max-h-[90svh] w-full max-w-lg overflow-y-auto border border-[#102A25]/20 bg-[#E9E7DE] p-5 text-[#202923] dark:border-[#E9E7DE]/18 dark:bg-[#0D221E] dark:text-[#E9E7DE] sm:p-6 md:p-8">
+            <div className="flex items-start justify-between gap-4 border-b border-[#102A25]/15 pb-4 dark:border-[#E9E7DE]/14">
               <div>
                 <h2
                   id="cookie-dialog-title"
-                  className="font-display text-xl font-medium text-[#102A25]"
+                  className="font-display text-xl font-medium text-[#102A25] dark:text-[#E9E7DE]"
                 >
                   Cookie Preferences
                 </h2>
-                <p className="mt-1 text-xs leading-relaxed text-[#3F4B44]">
+                <p className="mt-1 text-xs leading-relaxed text-[#3F4B44] dark:text-[#E9E7DE]/72">
                   Choose which optional storage categories you allow. Changes
                   take effect immediately.
                 </p>
@@ -180,34 +181,34 @@ export function CookieConsent() {
                 type="button"
                 onClick={() => setPanelOpen(false)}
                 aria-label="Close cookie preferences"
-                className="inline-flex h-9 w-9 shrink-0 items-center justify-center border border-[#102A25]/20 text-[#102A25] hover:bg-[#102A25]/5"
+                className="inline-flex h-10 w-10 shrink-0 items-center justify-center border border-[#102A25]/20 text-[#102A25] hover:bg-[#102A25]/5 dark:border-[#E9E7DE]/22 dark:text-[#E9E7DE] dark:hover:bg-[#E9E7DE]/10"
               >
                 <X className="h-4 w-4" aria-hidden="true" />
               </button>
             </div>
 
-            <div className="divide-y divide-[#102A25]/12 py-2">
+            <div className="divide-y divide-[#102A25]/12 py-2 dark:divide-[#E9E7DE]/12">
               <div className="flex items-start justify-between gap-4 py-4">
                 <div>
-                  <p className="text-sm font-medium text-[#102A25]">
+                  <p className="text-sm font-medium text-[#102A25] dark:text-[#E9E7DE]">
                     Essential cookies
                   </p>
-                  <p className="mt-1 text-xs leading-relaxed text-[#3F4B44]">
+                  <p className="mt-1 text-xs leading-relaxed text-[#3F4B44] dark:text-[#E9E7DE]/72">
                     Required for security, basic site operation, and saving your
                     privacy choice. Always active.
                   </p>
                 </div>
-                <span className="shrink-0 text-xs font-medium text-[#102A25]">
+                <span className="shrink-0 text-xs font-medium text-[#102A25] dark:text-[#B9D6B8]">
                   Required
                 </span>
               </div>
 
               <label className="flex cursor-pointer items-start justify-between gap-4 py-4">
                 <div>
-                  <p className="text-sm font-medium text-[#102A25]">
+                  <p className="text-sm font-medium text-[#102A25] dark:text-[#E9E7DE]">
                     Analytics
                   </p>
-                  <p className="mt-1 text-xs leading-relaxed text-[#3F4B44]">
+                  <p className="mt-1 text-xs leading-relaxed text-[#3F4B44] dark:text-[#E9E7DE]/72">
                     Helps us understand which pages and service guides are most
                     useful. Off until you opt in.
                   </p>
@@ -216,16 +217,16 @@ export function CookieConsent() {
                   type="checkbox"
                   checked={draftAnalytics}
                   onChange={(e) => setDraftAnalytics(e.target.checked)}
-                  className="mt-1 h-4 w-4 accent-[#102A25]"
+                  className="mt-1 h-4 w-4 shrink-0 accent-[#102A25] dark:accent-[#B9D6B8]"
                 />
               </label>
 
               <label className="flex cursor-pointer items-start justify-between gap-4 py-4">
                 <div>
-                  <p className="text-sm font-medium text-[#102A25]">
+                  <p className="text-sm font-medium text-[#102A25] dark:text-[#E9E7DE]">
                     Marketing &amp; campaign attribution
                   </p>
-                  <p className="mt-1 text-xs leading-relaxed text-[#3F4B44]">
+                  <p className="mt-1 text-xs leading-relaxed text-[#3F4B44] dark:text-[#E9E7DE]/72">
                     Supports future optional campaign measurement when enabled.
                   </p>
                 </div>
@@ -233,23 +234,23 @@ export function CookieConsent() {
                   type="checkbox"
                   checked={draftMarketing}
                   onChange={(e) => setDraftMarketing(e.target.checked)}
-                  className="mt-1 h-4 w-4 accent-[#102A25]"
+                  className="mt-1 h-4 w-4 shrink-0 accent-[#102A25] dark:accent-[#B9D6B8]"
                 />
               </label>
             </div>
 
-            <div className="mt-4 flex flex-wrap items-center justify-end gap-3 border-t border-[#102A25]/15 pt-5">
+            <div className="mt-4 flex flex-wrap items-center justify-end gap-3 border-t border-[#102A25]/15 pt-5 dark:border-[#E9E7DE]/14">
               <button
                 type="button"
                 onClick={() => persist(false, false)}
-                className="min-h-[40px] border border-[#102A25]/30 px-4 text-xs font-medium text-[#102A25] hover:border-[#102A25]"
+                className="min-h-[42px] border border-[#102A25]/30 px-4 text-xs font-medium text-[#102A25] hover:border-[#102A25] dark:border-[#E9E7DE]/28 dark:text-[#E9E7DE] dark:hover:border-[#E9E7DE]"
               >
                 Reject non-essential
               </button>
               <button
                 type="button"
                 onClick={() => persist(draftAnalytics, draftMarketing)}
-                className="min-h-[40px] bg-[#102A25] px-5 text-xs font-medium text-[#E9E7DE] hover:bg-[#1B3D36]"
+                className="min-h-[42px] bg-[#102A25] px-5 text-xs font-medium text-[#E9E7DE] hover:bg-[#1B3D36] dark:bg-[#E9E7DE] dark:text-[#102A25] dark:hover:bg-[#B9D6B8]"
               >
                 Save preferences
               </button>

@@ -4,9 +4,9 @@ import { breadcrumbJsonLd, buildMetadata } from '@/lib/seo';
 import { PageHero } from '@/components/editorial-blocks';
 
 export const metadata: Metadata = buildMetadata({
-  title: 'Privacy Policy — Emerald Arc Creative',
+  title: 'Privacy Policy | Emerald Arc Creative',
   description:
-    'How Emerald Arc Creative collects, uses, stores, and protects personal information shared through this website.',
+    'How Emerald Arc Creative collects, uses, shares, retains, and protects personal data.',
   path: '/privacy',
 });
 
@@ -26,8 +26,8 @@ export default function PrivacyPage() {
       />
       <PageHero
         eyebrow="Legal"
-        title="Privacy Policy"
-        description="Placeholder framework — confirm legal entity registration details, governing jurisdiction, and data retention timelines with qualified counsel prior to commercial launch."
+        title="Privacy policy"
+        description={`Last updated: ${SITE_CONFIG.placeholders.legalUpdated}`}
         tone="light"
         breadcrumbs={[
           { label: 'Home', href: '/' },
@@ -35,73 +35,82 @@ export default function PrivacyPage() {
         ]}
       />
 
-      <section className="bg-[#E9E7DE] py-16 md:py-24">
+      <section className="bg-[#E9E7DE] py-12 md:py-24 dark:bg-[#091916]">
         <div className="ea-container">
-          <div className="max-w-3xl space-y-10 text-base leading-[1.72] text-[#202923]">
-            <section className="border-t border-[#102A25]/14 pt-6">
-              <h2 className="font-display text-2xl font-medium text-[#102A25]">
-                1. Data controller
+          <div className="max-w-3xl space-y-8 text-[0.95rem] leading-[1.72] text-[#202923] sm:space-y-10 sm:text-base dark:text-[#E9E7DE]/84">
+            <section className="border-t border-[#102A25]/14 pt-6 dark:border-[#E9E7DE]/14">
+              <h2 className="font-display text-xl font-medium text-[#102A25] sm:text-2xl dark:text-[#E9E7DE]">
+                Who we are
               </h2>
-              <p className="mt-3">
-                This website is operated by {SITE_CONFIG.name}. Registered
-                entity details: {SITE_CONFIG.placeholders.companyRegistration}.
-                Privacy enquiries may be directed to{' '}
-                <a
-                  href={`mailto:${SITE_CONFIG.contactEmail}`}
-                  className="underline underline-offset-4"
-                >
-                  {SITE_CONFIG.contactEmail}
-                </a>
-                .
+              <p className="mt-3 break-words">
+                {SITE_CONFIG.placeholders.companyRegistration},{' '}
+                {SITE_CONFIG.placeholders.privacyEmail}.
               </p>
             </section>
 
-            <section className="border-t border-[#102A25]/14 pt-6">
-              <h2 className="font-display text-2xl font-medium text-[#102A25]">
-                2. Information we collect
+            <section className="border-t border-[#102A25]/14 pt-6 dark:border-[#E9E7DE]/14">
+              <h2 className="font-display text-xl font-medium text-[#102A25] sm:text-2xl dark:text-[#E9E7DE]">
+                What we collect
               </h2>
               <p className="mt-3">
-                When you voluntarily submit a contact message, project brief,
-                partnership enquiry, freelancer application, or launch
-                notification request, we collect only the fields shown in that
-                form — such as your name, email address, organisation, and
-                project summary.
+                Details you send through forms, email or WhatsApp, including
+                name, contact details, business information and project details;
+                job or network applications; and technical data such as device,
+                browser and pages visited.
               </p>
             </section>
 
-            <section className="border-t border-[#102A25]/14 pt-6">
-              <h2 className="font-display text-2xl font-medium text-[#102A25]">
-                3. How information is used
+            <section className="border-t border-[#102A25]/14 pt-6 dark:border-[#E9E7DE]/14">
+              <h2 className="font-display text-xl font-medium text-[#102A25] sm:text-2xl dark:text-[#E9E7DE]">
+                Why and on what basis
               </h2>
               <p className="mt-3">
-                We process submitted details solely to review and respond to
-                your enquiry, evaluate potential collaborations, or notify you
-                about the future launch you opted into. We do not sell personal
-                information to third parties.
+                To answer enquiries and prepare proposals at your request;
+                deliver contracts; consider applications; improve and secure the
+                site under legitimate interests; send marketing or use
+                non-essential cookies with consent; and meet legal duties.
               </p>
             </section>
 
-            <section className="border-t border-[#102A25]/14 pt-6">
-              <h2 className="font-display text-2xl font-medium text-[#102A25]">
-                4. Cookies &amp; analytics
+            <section className="border-t border-[#102A25]/14 pt-6 dark:border-[#E9E7DE]/14">
+              <h2 className="font-display text-xl font-medium text-[#102A25] sm:text-2xl dark:text-[#E9E7DE]">
+                Who receives it
               </h2>
               <p className="mt-3">
-                Non-essential analytics remain disabled unless you actively opt
-                in through the cookie preference interface. Essential browser
-                storage records only your consent preference.
+                Service providers such as{' '}
+                {SITE_CONFIG.placeholders.serviceProviders} and collaborators
+                bound by confidentiality. Some may process data outside your
+                country, with safeguards required by law. We do not sell
+                personal data.
               </p>
             </section>
 
-            <section className="border-t border-[#102A25]/14 pt-6">
-              <h2 className="font-display text-2xl font-medium text-[#102A25]">
-                5. Your rights
+            <section className="border-t border-[#102A25]/14 pt-6 dark:border-[#E9E7DE]/14">
+              <h2 className="font-display text-xl font-medium text-[#102A25] sm:text-2xl dark:text-[#E9E7DE]">
+                How long we keep it
+              </h2>
+              <p className="mt-3">{SITE_CONFIG.placeholders.dataRetention}.</p>
+            </section>
+
+            <section className="border-t border-[#102A25]/14 pt-6 dark:border-[#E9E7DE]/14">
+              <h2 className="font-display text-xl font-medium text-[#102A25] sm:text-2xl dark:text-[#E9E7DE]">
+                Your rights
               </h2>
               <p className="mt-3">
-                Depending on your jurisdiction, you may request access to,
-                correction of, or deletion of personal data held about you by
-                emailing {SITE_CONFIG.contactEmail}.
+                Depending on where you live (including under Nigeria&rsquo;s Data
+                Protection Act 2023 and the UK GDPR), you may request access,
+                correction, deletion, restriction, objection or a copy of your
+                data, and withdraw consent. Contact{' '}
+                {SITE_CONFIG.placeholders.privacyEmail}. You may also complain
+                to your data protection authority, such as the Nigeria Data
+                Protection Commission.
               </p>
             </section>
+
+            <p className="border-t border-[#102A25]/14 pt-6 text-xs text-[#3F4B44] dark:border-[#E9E7DE]/14 dark:text-[#E9E7DE]/65">
+              Have a qualified person review this policy and replace all
+              bracketed placeholders before launch.
+            </p>
           </div>
         </div>
       </section>

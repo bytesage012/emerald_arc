@@ -4,9 +4,9 @@ import { PageHero } from '@/components/editorial-blocks';
 import { PartnerForm } from '@/components/partner-form';
 
 export const metadata: Metadata = buildMetadata({
-  title: 'White-Label Partnerships — Emerald Arc Creative',
+  title: 'White-Label Design & Development Partner | Emerald Arc',
   description:
-    'Dependable white-label design, engineering, marketing, and motion delivery for agencies and independent creative directors.',
+    'Add design, development and content capacity to your agency through agreed white-label partnerships.',
   path: '/partners',
 });
 
@@ -26,44 +26,43 @@ export default function PartnersPage() {
       />
 
       <PageHero
-        eyebrow="Agency partnerships"
-        title="White-label execution built to protect your client relationships."
-        description="We partner discreetly with creative agencies, consultancies, and independent directors who need reliable design, Next.js engineering, UI/UX, or motion capacity without adding full-time overhead."
+        eyebrow="White-label partnerships"
+        title="A white-label partner for extra capacity"
+        description="When your pipeline is full or a client needs a skill you lack, we can work behind your brand."
         breadcrumbs={[
           { label: 'Home', href: '/' },
           { label: 'Partners' },
         ]}
       />
 
-      <section className="bg-[#E9E7DE] py-20 md:py-24">
+      <section className="bg-[#E9E7DE] py-14 md:py-24 dark:bg-[#091916]">
         <div className="ea-container">
-          <div className="grid grid-cols-1 gap-16 lg:grid-cols-12">
-            <aside className="space-y-8 lg:col-span-4">
-              <div className="border-t border-[#102A25]/20 pt-5">
-                <h2 className="font-display text-xl font-medium text-[#102A25]">
-                  How we collaborate
+          <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
+            <aside className="space-y-7 sm:space-y-8 lg:col-span-4">
+              <div className="border-t border-[#102A25]/20 pt-5 dark:border-[#E9E7DE]/18">
+                <h2 className="font-display text-xl font-medium text-[#102A25] dark:text-[#E9E7DE]">
+                  We support
                 </h2>
-                <ul className="mt-4 space-y-3 text-sm leading-relaxed text-[#202923]/86">
-                  <li>Strict NDA readiness and discreet communication.</li>
-                  <li>Clean codebases, Figma libraries, and documentation handed over cleanly.</li>
-                  <li>Realistic milestones scoped before you commit client dates.</li>
-                  <li>Available for single overflow projects or ongoing retainers.</li>
-                </ul>
-              </div>
-              <div className="border-t border-[#102A25]/20 pt-5">
-                <h2 className="text-xs font-medium tracking-[0.06em] text-[#3F4B44]">
-                  Partner fit
-                </h2>
-                <p className="mt-2.5 text-sm leading-relaxed text-[#202923]/84">
-                  Best suited to brand studios, PR teams, product consultancies,
-                  and digital agencies needing consistent specialist delivery.
+                <p className="mt-3 text-sm leading-relaxed text-[#202923]/86 dark:text-[#E9E7DE]/80">
+                  Design, websites and software, UI/UX, marketing content, video
+                  and motion.
                 </p>
+              </div>
+              <div className="border-t border-[#102A25]/20 pt-5 dark:border-[#E9E7DE]/18">
+                <h2 className="font-display text-xl font-medium text-[#102A25] dark:text-[#E9E7DE]">
+                  How it works
+                </h2>
+                <ul className="mt-4 space-y-3 text-sm leading-relaxed text-[#202923]/86 dark:text-[#E9E7DE]/80">
+                  <li>Agree the brief, confidentiality and ownership.</li>
+                  <li>Decide who contacts the client.</li>
+                  <li>Deliver and review through your team.</li>
+                </ul>
               </div>
             </aside>
 
             <div className="lg:col-span-7 lg:col-start-6">
-              <div className="border-t border-[#102A25]/20 pt-6">
-                <h2 className="mb-6 font-display text-2xl font-medium text-[#102A25]">
+              <div className="border-t border-[#102A25]/20 pt-6 dark:border-[#E9E7DE]/18">
+                <h2 className="mb-6 font-display text-2xl font-medium text-[#102A25] dark:text-[#E9E7DE]">
                   Introduce your agency
                 </h2>
                 <PartnerForm />

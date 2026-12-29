@@ -45,26 +45,75 @@ export type ContactFormInput = z.infer<typeof contactFormSchema>;
 
 export const SERVICE_OPTIONS = [
   'Arc Identity — Brand Identity & Graphic Design',
-  'Arc Digital — Web & Software Development',
+  'Arc Digital — Website or software',
   'Arc Experience — UI/UX Design',
   'Arc Marketing — Digital Marketing & Social',
-  'Arc Motion — Video, Content & Motion',
+  'Arc Motion — Content or motion',
+  'Not sure yet',
 ] as const;
 
-export const BUDGET_OPTIONS = [
-  'Under £5,000 (Focused sprint)',
-  '£5,000 – £12,000',
-  '£12,000 – £25,000',
-  '£25,000 – £50,000',
-  '£50,000+ (Multi-division programme)',
-  'Not decided yet — seeking guidance',
-] as const;
+export const SERVICE_SLUG_MAP: Record<string, (typeof SERVICE_OPTIONS)[number]> = {
+  'brand-identity': 'Arc Identity — Brand Identity & Graphic Design',
+  'web-development': 'Arc Digital — Website or software',
+  'ui-ux-design': 'Arc Experience — UI/UX Design',
+  'digital-marketing': 'Arc Marketing — Digital Marketing & Social',
+  'content-motion': 'Arc Motion — Content or motion',
+};
+
+export const CURRENCY_OPTIONS = ['NGN', 'USD', 'GBP', 'EUR'] as const;
+export type CurrencyCode = (typeof CURRENCY_OPTIONS)[number];
+
+export const BUDGET_OPTIONS_BY_CURRENCY: Record<CurrencyCode, readonly string[]> = {
+  NGN: [
+    'Under ₦1,500,000',
+    '₦1,500,000 – ₦4,000,000',
+    '₦4,000,000 – ₦10,000,000',
+    '₦10,000,000 – ₦25,000,000',
+    '₦25,000,000+',
+    'Not decided yet — seeking guidance',
+  ],
+  USD: [
+    'Under $2,500',
+    '$2,500 – $7,500',
+    '$7,500 – $15,000',
+    '$15,000 – $35,000',
+    '$35,000+',
+    'Not decided yet — seeking guidance',
+  ],
+  GBP: [
+    'Under £2,000',
+    '£2,000 – £6,000',
+    '£6,000 – £12,000',
+    '£12,000 – £25,000',
+    '£25,000+',
+    'Not decided yet — seeking guidance',
+  ],
+  EUR: [
+    'Under €2,500',
+    '€2,500 – €7,000',
+    '€7,000 – €15,000',
+    '€15,000 – €30,000',
+    '€30,000+',
+    'Not decided yet — seeking guidance',
+  ],
+};
+
+export const BUDGET_OPTIONS = BUDGET_OPTIONS_BY_CURRENCY.GBP;
 
 export const TIMELINE_OPTIONS = [
   'As soon as possible (within 2–4 weeks)',
   'Next 1–2 months',
   'This quarter',
   'Exploratory / later this year',
+] as const;
+
+export const REFERRAL_OPTIONS = [
+  'Search engine (Google / Bing)',
+  'Instagram or LinkedIn',
+  'Referral or word of mouth',
+  'Existing client / agency partner',
+  'Article or online directory',
+  'Other',
 ] as const;
 
 export const projectEnquirySchema = z.object({
@@ -97,8 +146,11 @@ export const projectEnquirySchema = z.object({
     .max(2000),
 
   // Step 3: Budget & timing
+  currency: z.enum(CURRENCY_OPTIONS).optional(),
   budget: z.string().trim().min(1, 'Please select an indicative budget range.').max(120),
   timeline: z.string().trim().min(1, 'Please select a preferred timeline.').max(120),
+  idealStartDate: z.string().trim().max(40).optional(),
+  deadline: z.string().trim().max(40).optional(),
   notes: z.string().trim().max(2000).optional(),
 
   // Step 4: Contact & consent
@@ -110,8 +162,9 @@ export const projectEnquirySchema = z.object({
   role: z.string().trim().max(120).optional(),
   email: z.string().trim().email('Please enter a valid email address.').max(180),
   phone: z.string().trim().max(40).optional(),
+  referralSource: z.string().trim().max(120).optional(),
   consent: z.literal(true, {
-    message: 'Please agree to our Privacy Policy before submitting your brief.',
+    message: 'Please agree that Emerald Arc may use these details to respond to your enquiry.',
   }),
   website: z.string().max(0).optional(), // Honeypot
 });
@@ -182,6 +235,8 @@ export const freelancerApplicationSchema = z.object({
     .trim()
     .min(1, 'Please select your typical availability.')
     .max(100),
+  skills: z.string().trim().max(400).optional(),
+  rates: z.string().trim().max(200).optional(),
   introduction: z
     .string()
     .trim()
@@ -236,8 +291,11 @@ export function validateProjectStep(
       companySummary: true,
     }),
     3: projectEnquirySchema.pick({
+      currency: true,
       budget: true,
       timeline: true,
+      idealStartDate: true,
+      deadline: true,
       notes: true,
     }),
     4: projectEnquirySchema.pick({
@@ -245,6 +303,7 @@ export function validateProjectStep(
       role: true,
       email: true,
       phone: true,
+      referralSource: true,
       consent: true,
     }),
   };

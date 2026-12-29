@@ -18,11 +18,11 @@ export function FieldLabel({
   return (
     <label
       htmlFor={htmlFor}
-      className="mb-2 block text-sm font-medium text-[#102A25]"
+      className="mb-2 block text-sm font-medium text-[#102A25] dark:text-[#E9E7DE]"
     >
       {children}
       {required && (
-        <span className="ml-1 text-[#3F4B44]" aria-hidden="true">
+        <span className="ml-1 text-[#3F4B44] dark:text-[#B9D6B8]/80" aria-hidden="true">
           *
         </span>
       )}
@@ -42,7 +42,7 @@ export function FieldError({
     <p
       id={id}
       role="alert"
-      className="mt-1.5 flex items-center gap-1.5 text-xs font-medium text-[#7A271A]"
+      className="mt-1.5 flex items-center gap-1.5 text-xs font-medium text-[#7A271A] dark:text-[#F4A698]"
     >
       <AlertCircle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
       <span>{message}</span>
@@ -52,8 +52,10 @@ export function FieldError({
 
 export const inputBaseClasses = (hasError?: boolean) =>
   cn(
-    'min-h-[46px] w-full border bg-[#E9E7DE] px-3.5 py-2.5 text-sm text-[#102A25] placeholder:text-[#3F4B44]/65 transition-colors focus:border-[#102A25] focus:outline-none',
-    hasError ? 'border-[#7A271A]' : 'border-[#102A25]/24'
+    'min-h-[46px] w-full border bg-[#E9E7DE] px-3.5 py-2.5 text-sm text-[#102A25] placeholder:text-[#3F4B44]/65 transition-colors focus:border-[#102A25] focus:outline-none dark:bg-[#0E2420] dark:text-[#E9E7DE] dark:placeholder:text-[#E9E7DE]/45 dark:focus:border-[#B9D6B8]',
+    hasError
+      ? 'border-[#7A271A] dark:border-[#F4A698]'
+      : 'border-[#102A25]/24 dark:border-[#E9E7DE]/22'
   );
 
 export function HoneypotField({
@@ -105,7 +107,7 @@ export function FormStatusPanel({
     return (
       <div
         role="status"
-        className="border border-[#102A25]/25 bg-[#102A25] p-6 text-[#E9E7DE] md:p-8"
+        className="border border-[#102A25]/25 bg-[#102A25] p-5 text-[#E9E7DE] sm:p-6 md:p-8 dark:border-[#E9E7DE]/20 dark:bg-[#0D221E]"
       >
         <div className="flex items-start gap-3">
           <CheckCircle2
@@ -126,7 +128,7 @@ export function FormStatusPanel({
               <button
                 type="button"
                 onClick={onReset}
-                className="mt-5 inline-flex min-h-[40px] items-center border border-[#E9E7DE]/35 px-4 text-xs font-medium text-[#E9E7DE] hover:border-[#E9E7DE]"
+                className="mt-5 inline-flex min-h-[42px] w-full items-center justify-center border border-[#E9E7DE]/35 px-4 text-xs font-medium text-[#E9E7DE] transition-colors hover:border-[#E9E7DE] sm:w-auto"
               >
                 Send another submission
               </button>
@@ -145,39 +147,39 @@ export function FormStatusPanel({
     return (
       <div
         role="status"
-        className="border border-[#102A25]/28 bg-[#E2DFD5] p-6 text-[#102A25] md:p-8"
+        className="border border-[#102A25]/28 bg-[#E2DFD5] p-5 text-[#102A25] sm:p-6 md:p-8 dark:border-[#E9E7DE]/20 dark:bg-[#0D211D] dark:text-[#E9E7DE]"
       >
         <div className="flex items-start gap-3">
           <Info
-            className="mt-0.5 h-5 w-5 shrink-0 text-[#102A25]"
+            className="mt-0.5 h-5 w-5 shrink-0 text-[#102A25] dark:text-[#B9D6B8]"
             aria-hidden="true"
           />
-          <div className="w-full">
-            <h3 className="font-display text-xl font-medium text-[#102A25]">
+          <div className="min-w-0 w-full">
+            <h3 className="font-display text-xl font-medium text-[#102A25] dark:text-[#E9E7DE]">
               Brief validated — delivery not yet configured
             </h3>
-            <p className="mt-2 text-sm leading-relaxed text-[#202923]/90">
+            <p className="mt-2 text-sm leading-relaxed text-[#202923]/90 dark:text-[#E9E7DE]/82">
               {status.message}
             </p>
-            <p className="ea-num mt-2 text-xs text-[#3F4B44]">
+            <p className="ea-num mt-2 text-xs text-[#3F4B44] dark:text-[#B9D6B8]/85">
               Validation reference: {status.referenceId}
             </p>
 
-            <div className="mt-4 border-t border-[#102A25]/15 pt-4">
-              <p className="text-xs font-medium text-[#102A25]">
+            <div className="mt-4 border-t border-[#102A25]/15 pt-4 dark:border-[#E9E7DE]/15">
+              <p className="text-xs font-medium text-[#102A25] dark:text-[#E9E7DE]">
                 Required server configuration to enable live delivery:
               </p>
-              <p className="mt-1 font-mono text-xs text-[#3F4B44]">
+              <p className="mt-1 break-words font-mono text-xs text-[#3F4B44] dark:text-[#E9E7DE]/72">
                 {status.requiredEnv.join(' · ')}
               </p>
             </div>
 
-            <div className="mt-5 flex flex-wrap items-center gap-3">
+            <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
               {summaryText && (
                 <button
                   type="button"
                   onClick={handleCopy}
-                  className="inline-flex min-h-[42px] items-center gap-2 bg-[#102A25] px-4 text-xs font-medium text-[#E9E7DE] transition-colors hover:bg-[#1B3D36]"
+                  className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 bg-[#102A25] px-4 text-xs font-medium text-[#E9E7DE] transition-colors hover:bg-[#1B3D36] sm:w-auto dark:bg-[#E9E7DE] dark:text-[#102A25] dark:hover:bg-[#B9D6B8]"
                 >
                   {copied ? (
                     <>
@@ -194,7 +196,7 @@ export function FormStatusPanel({
               )}
               <a
                 href={mailtoHref}
-                className="inline-flex min-h-[42px] items-center border border-[#102A25]/35 px-4 text-xs font-medium text-[#102A25] transition-colors hover:border-[#102A25]"
+                className="inline-flex min-h-[44px] w-full items-center justify-center border border-[#102A25]/35 px-4 text-xs font-medium text-[#102A25] transition-colors hover:border-[#102A25] sm:w-auto dark:border-[#E9E7DE]/30 dark:text-[#E9E7DE] dark:hover:border-[#E9E7DE]"
               >
                 Open in email client
               </a>
@@ -202,7 +204,7 @@ export function FormStatusPanel({
                 <button
                   type="button"
                   onClick={onReset}
-                  className="inline-flex min-h-[42px] items-center px-2 text-xs font-medium text-[#3F4B44] underline underline-offset-4 hover:text-[#102A25]"
+                  className="inline-flex min-h-[42px] items-center justify-center px-2 text-xs font-medium text-[#3F4B44] underline underline-offset-4 hover:text-[#102A25] sm:justify-start dark:text-[#B9D6B8]/85 dark:hover:text-[#E9E7DE]"
                 >
                   Edit details
                 </button>
@@ -217,7 +219,7 @@ export function FormStatusPanel({
   return (
     <div
       role="alert"
-      className="border border-[#7A271A]/35 bg-[#7A271A]/5 p-5 text-[#7A271A]"
+      className="border border-[#7A271A]/35 bg-[#7A271A]/5 p-5 text-[#7A271A] dark:border-[#F4A698]/40 dark:bg-[#F4A698]/10 dark:text-[#F4A698]"
     >
       <div className="flex items-start gap-2.5">
         <AlertCircle className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />

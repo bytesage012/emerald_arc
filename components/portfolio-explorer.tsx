@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Link from 'next/link';
 import {
   filterPortfolioProjects,
   getPortfolioFilterCounts,
@@ -11,12 +12,12 @@ import { PortfolioCard } from './editorial-blocks';
 import { cn } from '@/lib/utils';
 
 const FILTER_OPTIONS: { value: PortfolioFilter; label: string }[] = [
-  { value: 'all', label: 'All Work' },
-  { value: 'brand-identity', label: 'Arc Identity' },
-  { value: 'web-development', label: 'Arc Digital' },
-  { value: 'ui-ux-design', label: 'Arc Experience' },
-  { value: 'digital-marketing', label: 'Arc Marketing' },
-  { value: 'content-motion', label: 'Arc Motion' },
+  { value: 'all', label: 'All' },
+  { value: 'brand-identity', label: 'Branding' },
+  { value: 'web-development', label: 'Web' },
+  { value: 'ui-ux-design', label: 'UI/UX' },
+  { value: 'digital-marketing', label: 'Marketing' },
+  { value: 'content-motion', label: 'Motion' },
 ];
 
 export function PortfolioExplorer({
@@ -33,8 +34,8 @@ export function PortfolioExplorer({
       {/* Filter Bar — flat editorial underline tabs */}
       <div
         role="tablist"
-        aria-label="Filter portfolio by Arc division"
-        className="flex flex-wrap items-center gap-x-6 gap-y-2 border-b border-[#102A25]/15 pb-3"
+        aria-label="Filter portfolio by discipline"
+        className="no-scrollbar -mx-4 flex flex-nowrap items-center gap-x-5 overflow-x-auto border-b border-[#102A25]/15 px-4 sm:mx-0 sm:flex-wrap sm:gap-x-6 sm:overflow-visible sm:px-0 dark:border-[#E9E7DE]/15"
       >
         {FILTER_OPTIONS.map((option) => {
           const isSelected = activeFilter === option.value;
@@ -47,10 +48,10 @@ export function PortfolioExplorer({
               aria-selected={isSelected}
               onClick={() => setActiveFilter(option.value)}
               className={cn(
-                'relative min-h-[40px] whitespace-nowrap pb-2 text-sm transition-colors',
+                'min-h-[44px] shrink-0 whitespace-nowrap border-b-2 pb-2.5 text-sm transition-colors',
                 isSelected
-                  ? 'font-medium text-[#102A25] after:absolute after:right-0 after:-bottom-[13px] after:left-0 after:h-[2px] after:bg-[#102A25]'
-                  : 'text-[#3F4B44] hover:text-[#102A25]'
+                  ? 'border-[#102A25] font-medium text-[#102A25] dark:border-[#B9D6B8] dark:text-[#E9E7DE]'
+                  : 'border-transparent text-[#3F4B44] hover:text-[#102A25] dark:text-[#B9D6B8]/75 dark:hover:text-[#E9E7DE]'
               )}
             >
               <span>{option.label}</span>
@@ -63,7 +64,7 @@ export function PortfolioExplorer({
       </div>
 
       {/* Results Count */}
-      <p className="ea-num mt-6 text-xs text-[#3F4B44]">
+      <p className="ea-num mt-6 text-xs text-[#3F4B44] dark:text-[#B9D6B8]/80">
         Showing {filtered.length}{' '}
         {filtered.length === 1 ? 'project' : 'projects'}
         {activeFilter !== 'all' &&
@@ -72,23 +73,22 @@ export function PortfolioExplorer({
 
       {/* Portfolio Grid */}
       {filtered.length > 0 ? (
-        <div className="mt-8 grid grid-cols-1 gap-x-10 gap-y-14 md:grid-cols-2">
+        <div className="mt-7 grid grid-cols-1 gap-x-10 gap-y-10 md:mt-8 md:grid-cols-2 md:gap-y-14">
           {filtered.map((project) => (
             <PortfolioCard key={project.slug} project={project} tone="light" />
           ))}
         </div>
       ) : (
-        <div className="mt-12 border-t border-[#102A25]/15 py-16 text-center">
-          <p className="font-display text-xl text-[#102A25]">
-            No projects published in this category yet.
+        <div className="mt-12 border-t border-[#102A25]/15 py-14 text-center dark:border-[#E9E7DE]/15">
+          <p className="font-display text-xl text-[#102A25] dark:text-[#E9E7DE]">
+            New work is on the way.
           </p>
-          <button
-            type="button"
-            onClick={() => setActiveFilter('all')}
-            className="mt-5 inline-flex min-h-[42px] items-center border border-[#102A25] px-5 text-sm font-medium text-[#102A25] hover:bg-[#102A25] hover:text-[#E9E7DE]"
+          <Link
+            href="/start-a-project"
+            className="mt-5 inline-flex min-h-[44px] w-full items-center justify-center bg-[#102A25] px-5 text-sm font-medium text-[#E9E7DE] transition-colors hover:bg-[#1B3D36] sm:w-auto dark:bg-[#E9E7DE] dark:text-[#102A25] dark:hover:bg-[#B9D6B8]"
           >
-            View all work
-          </button>
+            Tell us about your project
+          </Link>
         </div>
       )}
     </div>

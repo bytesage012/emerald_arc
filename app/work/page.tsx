@@ -6,9 +6,9 @@ import { CtaBand, PageHero } from '@/components/editorial-blocks';
 import { PortfolioExplorer } from '@/components/portfolio-explorer';
 
 export const metadata: Metadata = buildMetadata({
-  title: 'Work & Concept Studies — Emerald Arc Creative',
+  title: 'Our Design & Web Development Portfolio | Emerald Arc',
   description:
-    'Browse Emerald Arc Creative concept studies across brand identity, web development, UI/UX design, digital marketing, and motion.',
+    'See branding, website, product design, marketing and motion projects from Emerald Arc Creative.',
   path: '/work',
 });
 
@@ -33,16 +33,16 @@ export default async function WorkPage() {
       />
 
       <PageHero
-        eyebrow="Selected work"
-        title="Craft demonstrated clearly across every division."
-        description="Every entry below is explicitly labelled. Internal concept studies illustrate our creative direction, UX discipline, and technical standards without claiming unapproved client outcomes."
+        eyebrow="Portfolio"
+        title="Work with a purpose"
+        description="Explore how we approach brand, digital and content challenges. Client projects and self-initiated concepts are clearly labelled."
         breadcrumbs={[
           { label: 'Home', href: '/' },
           { label: 'Work' },
         ]}
       />
 
-      <section className="bg-[#E9E7DE] py-16 md:py-24">
+      <section className="bg-[#E9E7DE] py-12 md:py-24 dark:bg-[#091916]">
         <div className="ea-container">
           <PortfolioExplorer projects={projects} />
         </div>

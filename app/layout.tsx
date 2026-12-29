@@ -20,20 +20,24 @@ const plusJakarta = Plus_Jakarta_Sans({
 });
 
 export const viewport: Viewport = {
-  themeColor: '#102A25',
+  themeColor: [
+    { media: '(prefers-color-scheme: light)', color: '#102A25' },
+    { media: '(prefers-color-scheme: dark)', color: '#091916' },
+  ],
   width: 'device-width',
   initialScale: 1,
+  viewportFit: 'cover',
 };
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.siteUrl),
   title: {
-    default: `${SITE_CONFIG.name} — Strategy, Design & Engineering`,
+    default: 'Creative Digital Agency in Nigeria | Emerald Arc',
     template: `%s`,
   },
   description: SITE_CONFIG.description,
   openGraph: {
-    title: `${SITE_CONFIG.name} — Strategy, Design & Engineering`,
+    title: 'Creative Digital Agency in Nigeria | Emerald Arc',
     description: SITE_CONFIG.description,
     url: SITE_CONFIG.siteUrl,
     siteName: SITE_CONFIG.name,
@@ -41,7 +45,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: `${SITE_CONFIG.name} — Strategy, Design & Engineering`,
+    title: 'Creative Digital Agency in Nigeria | Emerald Arc',
     description: SITE_CONFIG.description,
   },
   robots: {
@@ -49,6 +53,8 @@ export const metadata: Metadata = {
     follow: true,
   },
 };
+
+const THEME_INIT_SCRIPT = `(function(){try{var t=localStorage.getItem('ea_theme');if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.classList.add('dark');}else{document.documentElement.classList.remove('dark');}}catch(e){}})();`;
 
 export default function RootLayout({
   children,
@@ -60,10 +66,12 @@ export default function RootLayout({
   return (
     <html
       lang="en"
+      data-scroll-behavior="smooth"
       className={`${inter.variable} ${plusJakarta.variable}`}
       suppressHydrationWarning
     >
       <head>
+        <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
         {/* General Sans from Fontshare with bundled Plus Jakarta Sans fallback */}
         <link
           rel="preconnect"
@@ -82,12 +90,12 @@ export default function RootLayout({
         />
       </head>
       <body
-        className="min-h-screen bg-[#E9E7DE] text-[#202923] antialiased selection:bg-[#102A25] selection:text-[#E9E7DE]"
+        className="min-h-screen bg-[#E9E7DE] text-[#202923] antialiased transition-colors duration-200 selection:bg-[#102A25] selection:text-[#E9E7DE] dark:bg-[#091916] dark:text-[#E9E7DE] dark:selection:bg-[#B9D6B8] dark:selection:text-[#091916]"
         suppressHydrationWarning
       >
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:bg-[#102A25] focus:text-[#E9E7DE] focus:px-4 focus:py-2.5 focus:text-sm focus:font-medium"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:bg-[#102A25] focus:px-4 focus:py-2.5 focus:text-sm focus:font-medium focus:text-[#E9E7DE] dark:focus:bg-[#E9E7DE] dark:focus:text-[#102A25]"
         >
           Skip to main content
         </a>

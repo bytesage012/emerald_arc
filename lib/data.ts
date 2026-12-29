@@ -13,452 +13,515 @@ export const SERVICE_DIVISIONS: ServiceDivision[] = [
     slug: 'brand-identity',
     number: '01',
     division: 'Arc Identity',
-    name: 'Brand Identity & Graphic Design',
-    headline: 'A visual identity built to hold its ground everywhere.',
+    name: 'Brand identity and graphic design',
+    headline: 'Brand identity design people can recognise and trust',
     shortDescription:
-      'Distinctive logos, typographic hierarchies, colour systems, and print-ready guidelines crafted for longevity rather than short-lived trends.',
+      'A distinctive identity your customers can recognise, applied consistently everywhere.',
     intro:
-      'A strong brand does more than look considered on a slide deck. Arc Identity builds coherent visual and verbal foundations that remain unmistakable across websites, packaging, decks, social channels, and physical touchpoints.',
+      'Your brand is what people remember before and after they speak to you. We help you decide what it should say, then design how it looks everywhere it appears.',
+    problemTitle: 'Is this you?',
+    problemStatement:
+      'You are launching and need an identity. Your business has outgrown its logo. Your flyers, website and social pages look like three different companies.',
+    ctaLabel: 'Discuss your brand',
     outcomes: [
-      'A cohesive identity system that scales as your offer grows',
-      'Clear brand guidelines your internal team and partners can follow',
-      'Consistent presentation across digital, print, and sales collateral',
-      'Sharper positioning that sets you apart from category noise',
+      'A clear positioning and visual direction across every touchpoint',
+      'A complete logo and identity system, not just a single mark',
+      'Consistent typography, colour, and layout rules teams can follow',
+      'Print-ready and digital brand collateral ready to launch',
     ],
     deliverables: [
       {
-        title: 'Discovery & Positioning',
+        title: 'Brand strategy and positioning',
         description:
-          'Audience research, competitive audit, visual direction boards, and tone-of-voice alignment before drawing a single mark.',
+          'Clarifying what your business stands for, who it speaks to, and how it should be remembered.',
       },
       {
-        title: 'Logo & Mark Architecture',
+        title: 'Logo design',
         description:
-          'Primary lockup, secondary marks, responsive icon variants, and monochrome rules supplied in vector and web formats.',
+          'Primary lockup, secondary marks, responsive icon variants, and monochrome rules.',
       },
       {
-        title: 'Typography & Colour Systems',
+        title: 'Colour and typography systems',
         description:
-          'Accessible palette pairings, contrast-checked usage ratios, and structured display/body font scales for digital and print.',
+          'Accessible palette pairings and disciplined font scales designed for both screen and print.',
       },
       {
-        title: 'Brand Guidelines Manual',
+        title: 'Brand guidelines',
         description:
-          'A practical reference document detailing spacing, composition rules, photography direction, and misuse examples.',
+          'Practical rules covering spacing, imagery, logo usage, and visual consistency.',
       },
       {
-        title: 'Collateral & Packaging Direction',
+        title: 'Social media graphics & presentations',
         description:
-          'Business stationery, presentation templates, campaign artwork, and tactile packaging layouts aligned with the core system.',
+          'Cohesive templates, decks, company profiles, and campaign creative ready for daily use.',
       },
       {
-        title: 'Digital Brand Kit',
+        title: 'Print collateral & packaging',
         description:
-          'Organised Figma libraries and exported asset folders ready to hand directly into web, product, and marketing teams.',
+          'Brochures, business cards, advertising creative, and packaging direction built to the core system.',
       },
     ],
     processHighlights: [
       {
         step: '01',
-        title: 'Audit & Direction',
+        title: 'Learn and align',
         detail:
-          'We clarify what your audience needs to understand and establish creative territory before committing to execution.',
+          'We learn about your business and audience, then agree a clear creative direction.',
       },
       {
         step: '02',
-        title: 'Concept Exploration',
+        title: 'Design and refine',
         detail:
-          'Two tightly argued identity directions shown in real-world contexts rather than isolated marks on blank slides.',
+          'We design identity concepts and refine the chosen route across real touchpoints.',
       },
       {
         step: '03',
-        title: 'System & Handover',
+        title: 'Handover with guidance',
         detail:
-          'Final refinement, master file production, and complete guidelines ready for immediate launch.',
+          'We hand over master files for print and screen with practical guidance on using them.',
       },
     ],
     idealFor: [
-      'New ventures launching with clear ambition',
-      'Established businesses outgrowing a fragmented look',
-      'Multi-service organisations aligning sub-brands',
-      'Founders preparing for major commercial launches',
+      'Businesses launching and needing a complete identity',
+      'Growing companies that have outgrown their original logo',
+      'Teams whose flyers, website, and social pages look disconnected',
     ],
     faqs: [
       {
-        question: 'Do we receive full ownership of the final brand files?',
+        question: 'What is the difference between a logo and a brand identity?',
         answer:
-          'Yes. Once final payment is settled, all approved master vector files, guidelines, and custom assets are handed over in full for your commercial use.',
+          'A logo is one mark. An identity is the full system of colour, type, imagery, voice and rules around it.',
       },
       {
-        question: 'Can Arc Identity work alongside an existing logo?',
+        question: 'Can you refresh my current brand?',
         answer:
-          'Yes. If your mark still holds equity, we can evolve the surrounding typography, palette, layouts, and guidelines without forcing an unnecessary reset.',
+          'Yes. We keep what still works and improve what does not.',
+      },
+      {
+        question: 'What files will I receive?',
+        answer:
+          'Formats for print and screen are listed in your proposal, along with ownership terms.',
       },
     ],
     image: '/images/work-identity.jpg',
     imageAlt:
       'Blind-debossed warm ivory stationery system beside a deep emerald linen box and brass ruler.',
     seo: {
-      title: 'Arc Identity — Brand Identity & Graphic Design',
+      title: 'Branding Agency in Nigeria | Emerald Arc Creative',
       description:
-        'Strategic brand identity, logo systems, typography, packaging direction, and brand guidelines from Emerald Arc Creative.',
+        'Brand strategy, logo design, visual identity and graphic design that help your business look clear, credible and consistent.',
     },
   },
   {
     slug: 'web-development',
     number: '02',
     division: 'Arc Digital',
-    name: 'Web & Software Development',
-    headline: 'Engineered for clarity, speed, and long-term control.',
+    name: 'Website and software development',
+    headline: 'Website design and development built to work for your business',
     shortDescription:
-      'Modern Next.js websites, structured content systems, and tailored web applications built with clean code, SEO discipline, and accessibility.',
+      'Responsive websites, online stores and custom applications built around your goals.',
     intro:
-      'Good design loses value the moment a site feels sluggish, fragile, or impossible to edit. Arc Digital turns creative direction into fast, dependable web platforms designed to convert enquiries and stay maintainable as your business evolves.',
+      'A website should explain what you do, earn trust and make the next step obvious. We design and build sites and software around that job.',
+    problemTitle: 'Technology chosen for the job',
+    problemStatement:
+      'We work with HTML, CSS, JavaScript, React, Next.js, Tailwind CSS, Node.js and PHP. We recommend what suits your needs and budget, and explain why in plain language.',
+    ctaLabel: 'Start your website',
     outcomes: [
-      'Responsive websites tailored to mobile, tablet, and widescreen monitors',
-      'Clean semantic structure that supports search visibility from day one',
-      'Maintainable content workflows so your team can publish independently',
-      'Validated enquiry pipelines with clear security and privacy boundaries',
+      'Responsive layouts tested across phones, tablets, and desktops',
+      'Functional and browser testing before handover',
+      'Basic security measures and performance optimisation',
+      'Clear handover notes and optional post-launch support',
     ],
     deliverables: [
       {
-        title: 'Marketing & Agency Websites',
+        title: 'Business websites',
         description:
-          'Editorial multi-page builds using Next.js, React, TypeScript, and modern image optimisation.',
+          'New company websites and thoughtful redesigns structured to explain your offer and convert enquiries.',
       },
       {
-        title: 'Headless CMS Architecture',
+        title: 'Landing pages',
         description:
-          'Structured content modelling with Sanity CMS boundaries for case studies, articles, and service pages.',
+          'Focused campaign pages built to support product launches, offers, and advertising.',
       },
       {
-        title: 'Custom Web Applications',
+        title: 'E-commerce stores',
         description:
-          'Bespoke portals, quoting flows, interactive catalogues, and workflow integrations engineered around real requirements.',
+          'Online stores complete with catalogue, cart, checkout, and order management.',
       },
       {
-        title: 'Technical SEO & Performance',
+        title: 'Custom software & web apps',
         description:
-          'Metadata architecture, XML sitemaps, structured data, Core Web Vitals tuning, and accessible markup.',
+          'Web applications, dashboards, SaaS MVPs, API integrations, back ends, and databases.',
       },
       {
-        title: 'API & Form Integrations',
+        title: 'Technology stack',
         description:
-          'Server-side validation, spam protection, CRM routing boundaries, and transactional email architecture.',
+          'HTML, CSS, JavaScript, React, Next.js, Tailwind CSS, Node.js, and PHP matched to your goals.',
       },
       {
-        title: 'Ongoing Support & Handover',
+        title: 'Care & maintenance',
         description:
-          'Clean documentation, repository handover, deployment readiness checks, and optional retainer support.',
+          'Ongoing maintenance, performance work, and troubleshooting under an agreed support plan.',
       },
     ],
     processHighlights: [
       {
         step: '01',
-        title: 'Technical Scoping',
+        title: 'Scope and stack',
         detail:
-          'We define sitemap, content models, integrations, and performance targets before writing production code.',
+          'We recommend the right platform and structure for your needs and budget, explained in plain language.',
       },
       {
         step: '02',
-        title: 'Component Engineering',
+        title: 'Design and build',
         detail:
-          'Reusable, typed UI components built mobile-first with strict contrast, keyboard, and responsive checks.',
+          'Responsive pages, clean semantic code, functional testing, and basic security checks built in.',
       },
       {
         step: '03',
-        title: 'QA & Launch Readiness',
+        title: 'Launch and handover',
         detail:
-          'Cross-viewport testing, form validation checks, SEO verification, and structured deployment handover.',
+          'Performance optimisation, browser checks, clear handover notes, and optional ongoing support.',
       },
     ],
     idealFor: [
-      'Service businesses turning website traffic into enquiries',
-      'Brands needing a bespoke site free of bloated page-builders',
-      'Agencies requiring reliable white-label development partners',
-      'Teams migrating legacy sites onto modern architecture',
+      'Businesses launching or redesigning a company website',
+      'Retailers needing a dependable e-commerce store',
+      'Teams building web apps, dashboards, or SaaS MVPs',
     ],
     faqs: [
       {
-        question: 'Which technology stack do you build on?',
+        question: 'How long does a website take?',
         answer:
-          'Our default web architecture uses Next.js (App Router), React, TypeScript, Tailwind CSS, and Sanity CMS where dynamic editorial management is beneficial.',
+          'It depends on the number of pages, features and how quickly content arrives. Your proposal sets out the timeline.',
       },
       {
-        question: 'Will we be able to update text and case studies ourselves?',
+        question: 'Can you redesign my existing site?',
         answer:
-          'Yes. Content is structured cleanly in data models and CMS-ready boundaries so updates never require rebuilding layouts.',
+          'Yes, including a plan to protect pages that already get search traffic.',
+      },
+      {
+        question: 'Do you provide support after launch?',
+        answer:
+          'Yes, under an agreed support plan.',
       },
     ],
     image: '/images/work-digital.jpg',
     imageAlt:
       'Matte charcoal laptop resting on a carved warm ivory travertine plinth against a deep emerald wall.',
     seo: {
-      title: 'Arc Digital — Web & Software Development',
+      title: 'Website Design Company in Nigeria | Emerald Arc',
       description:
-        'Custom Next.js websites, web applications, CMS architecture, and technical SEO engineering by Emerald Arc Creative.',
+        'Business websites, e-commerce stores, web apps and SaaS MVPs built to be responsive, fast and easy to use.',
     },
   },
   {
     slug: 'ui-ux-design',
     number: '03',
     division: 'Arc Experience',
-    name: 'UI/UX Design',
-    headline: 'Interfaces shaped around how people actually decide.',
+    name: 'UI/UX design',
+    headline: 'UI/UX design that feels clear from the first click',
     shortDescription:
-      'User flows, wireframes, interactive prototypes, and scalable design systems that remove friction across websites and digital products.',
+      'Clear interfaces that help people find what they need and take action.',
     intro:
-      'Every unclear button, cramped mobile screen, or confusing form costs attention and trust. Arc Experience balances structural clarity with refined art direction so digital journeys feel effortless from first click to final action.',
+      'When people cannot work out what to do, they leave. We design journeys and interfaces that help them move with confidence.',
+    problemTitle: 'Our approach',
+    problemStatement:
+      'Understand the users and the goal. Map the journey. Test the structure with simple wireframes. Design the interface. Prototype, review and hand over to developers.',
+    ctaLabel: 'Improve your product',
     outcomes: [
-      'Clearer user journeys that guide visitors toward meaningful action',
-      'Reduced development rework through validated prototypes and specs',
-      'Reusable design systems that keep future screens visually consistent',
-      'WCAG 2.2 AA accessibility built directly into component decisions',
+      'Clear user journeys that reduce confusion and drop-off',
+      'Validated structure tested through wireframes and prototypes',
+      'Consistent interfaces powered by reusable design systems',
+      'Clean developer handoff files ready to build',
     ],
     deliverables: [
       {
-        title: 'UX Audits & Information Architecture',
+        title: 'User journey mapping',
         description:
-          'Heuristic evaluation of existing flows, sitemap restructuring, and prioritised usability improvements.',
+          'Mapping how visitors move through your website or product to reach key actions.',
       },
       {
-        title: 'Wireframing & User Flows',
+        title: 'Wireframes',
         description:
-          'Low-fidelity structural blueprints clarifying content priority, navigation, and edge cases early.',
+          'Simple structural blueprints to test layout logic and priorities before visual polish.',
       },
       {
-        title: 'High-Fidelity Interface Design',
+        title: 'Interactive prototypes',
         description:
-          'Editorial web and product UI crafted across desktop, tablet, and mobile breakpoints.',
+          'Clickable flows that let stakeholders test and review real interactions early.',
       },
       {
-        title: 'Interactive Prototypes',
+        title: 'Website and mobile app interfaces',
         description:
-          'Clickable Figma flows built for stakeholder review and real user testing before engineering starts.',
+          'Clean, responsive screens crafted for clarity, hierarchy, and ease of use.',
       },
       {
-        title: 'Design Systems & Tokens',
+        title: 'Dashboards & design systems',
         description:
-          'Documented typography scales, colour tokens, states, and component variants ready for development.',
+          'Structured data views and reusable component libraries that keep products consistent.',
+      },
+      {
+        title: 'Usability reviews & redesigns',
+        description:
+          'Practical reviews that pinpoint friction in existing products and prioritise fixes.',
       },
     ],
     processHighlights: [
       {
         step: '01',
-        title: 'Flow Mapping',
+        title: 'Understand and map',
         detail:
-          'We map entry points, decision barriers, and conversion goals for every core user task.',
+          'Understand the users and the goal, then map the journey clearly.',
       },
       {
         step: '02',
-        title: 'Prototype & Refine',
+        title: 'Wireframe and design',
         detail:
-          'Interactive layouts are reviewed across desktop and mobile sizes to catch friction before build.',
+          'Test the structure with simple wireframes, then design the interface.',
       },
       {
         step: '03',
-        title: 'Developer Handoff',
+        title: 'Prototype and hand over',
         detail:
-          'Annotated specs covering hover, focus, loading, empty, error, and responsive states.',
+          'Prototype, review and hand over organised files to developers.',
       },
     ],
     idealFor: [
-      'Product teams launching new web or SaaS interfaces',
-      'Organisations experiencing high drop-off on key forms',
-      'Growing brands uniting multiple tools under one design system',
+      'Product teams designing websites, apps, or dashboards',
+      'Organisations experiencing friction in key customer flows',
+      'Teams wanting design files ready for in-house developers',
     ],
     faqs: [
       {
-        question: 'Can you redesign an existing product without rebuilding it from scratch?',
+        question: 'What is the difference between UI and UX?',
         answer:
-          'Yes. We regularly begin with a targeted UX audit and phased interface refresh focused on the highest-impact journeys first.',
+          'UX is how the product works for someone. UI is what they see and touch.',
       },
       {
-        question: 'Do you hand designs directly to our engineering team?',
+        question: 'Can you design without building?',
         answer:
-          'Yes. Every engagement includes clean Figma component libraries, token definitions, and clear interaction documentation.',
+          'Yes. We can deliver design files your developers can use.',
+      },
+      {
+        question: 'Can you review an existing product?',
+        answer:
+          'Yes. A usability review identifies friction and suggests priorities.',
       },
     ],
     image: '/images/work-ux.jpg',
     imageAlt:
       'Slim matte tablet and smartphone displaying structured wireframe layouts on pale sage limestone.',
     seo: {
-      title: 'Arc Experience — UI/UX Design & Design Systems',
+      title: 'UI/UX Design Agency in Nigeria | Emerald Arc',
       description:
-        'UX research, wireframes, responsive interface design, prototypes, and accessible design systems from Emerald Arc Creative.',
+        'UX research, wireframes, prototypes and interface design for websites, mobile apps and dashboards that feel easy to use.',
     },
   },
   {
     slug: 'digital-marketing',
     number: '04',
     division: 'Arc Marketing',
-    name: 'Digital Marketing & Social',
-    headline: 'Visibility built on clear strategy, not loud noise.',
+    name: 'Digital marketing and social media',
+    headline: 'Digital marketing and social media management with a plan',
     shortDescription:
-      'Search strategy, editorial social media management, campaign direction, and conversion-focused content aligned with your brand.',
+      'Planned, consistent communication that builds visibility.',
     intro:
-      'Publishing without positioning wastes both budget and credibility. Arc Marketing connects your visual identity and website with deliberate search, content, and social execution built to attract qualified enquiries over time.',
+      'Posting whenever you find time is not a strategy. We help you decide what to say, who it is for, where to say it and how to tell whether it is working.',
+    problemTitle: 'Paid advertising',
+    problemStatement:
+      'We can manage paid campaigns once budget, account access and measurement are agreed. Advertising spend is separate from our fee unless your proposal says otherwise.',
+    ctaLabel: 'Plan your marketing',
     outcomes: [
-      'Consistent brand voice across social, search, and campaign touchpoints',
-      'Structured content calendars grounded in real audience questions',
-      'Stronger alignment between traffic sources and landing page messaging',
-      'Transparent reporting tied to meaningful actions rather than vanity metrics',
+      'Clear content planning instead of ad-hoc posting',
+      'Consistent brand voice across social channels and campaigns',
+      'Steady search engine optimisation fundamentals over time',
+      'Honest performance reporting tied to agreed goals',
     ],
     deliverables: [
       {
-        title: 'Channel & Content Strategy',
+        title: 'Social media strategy & management',
         description:
-          'Clear audience definition, messaging pillars, channel prioritisation, and editorial cadence.',
+          'Structured channel strategy, account management, and consistent visual direction.',
       },
       {
-        title: 'Search & On-Page SEO Guidance',
+        title: 'Content calendars & scheduling',
         description:
-          'Keyword intent mapping, service page structures, metadata drafting, and internal linking plans.',
+          'Planned editorial calendars, captions, and timely scheduling across platforms.',
       },
       {
-        title: 'Social Media Direction & Management',
+        title: 'Community management',
         description:
-          'Art-directed templates, copywriting, scheduling frameworks, and cohesive visual grids.',
+          'Thoughtful day-to-day engagement keeping your brand responsive and on voice.',
       },
       {
-        title: 'Campaign Creative & Landing Alignment',
+        title: 'Search engine optimisation',
         description:
-          'Coordinated paid and organic campaign assets paired directly with conversion-ready web pages.',
+          'On-page structure, helpful content direction, and ongoing search improvements.',
       },
       {
-        title: 'Analytics & Consent-First Measurement',
+        title: 'Campaign planning & ad creative',
         description:
-          'Clean goal tracking implemented only after appropriate user cookie consent is granted.',
+          'Coordinated campaign concepts, messaging, and creative assets ready to publish.',
+      },
+      {
+        title: 'Performance reporting',
+        description:
+          'Clear, honest summaries showing what happened and what to improve next.',
       },
     ],
     processHighlights: [
       {
         step: '01',
-        title: 'Positioning & Audit',
+        title: 'Plan the message',
         detail:
-          'We review current visibility, messaging gaps, and competitor tone before shaping a plan.',
+          'Decide what to say, who it is for, and which channels deserve your focus.',
       },
       {
         step: '02',
-        title: 'Campaign Execution',
+        title: 'Publish consistently',
         detail:
-          'Cohesive copy, visual creative, and landing flows produced under one shared direction.',
+          'Run calendars, creative, SEO updates, and agreed campaigns with steady discipline.',
       },
       {
         step: '03',
-        title: 'Review & Refine',
+        title: 'Measure and report',
         detail:
-          'Structured reporting highlighting what holds attention, drives qualified enquiries, and merits investment.',
+          'Review progress against sensible goals and report plainly on what is working.',
       },
     ],
     idealFor: [
-      'B2B and service brands looking to sustain consistent visibility',
-      'Companies launching a new website or refreshed identity',
-      'Teams tired of disconnected freelancers posting off-brand content',
+      'Businesses tired of posting inconsistently without a plan',
+      'Brands launching new websites, products, or identities',
+      'Teams seeking honest SEO and campaign support',
     ],
     faqs: [
       {
-        question: 'Do you guarantee specific ranking positions or ad returns?',
+        question: 'Can you guarantee followers, sales or a top Google position?',
         answer:
-          'No honest agency can guarantee search rankings or revenue. We commit to disciplined strategy, transparent execution, and clear reporting around real commercial indicators.',
+          'No. No honest agency controls platforms or search results. We agree sensible goals, do the work and report what happens.',
       },
       {
-        question: 'Can Arc Marketing collaborate with our in-house team?',
+        question: 'How soon will I see results?',
         answer:
-          'Yes. We regularly establish the content strategy, templates, and creative direction that in-house marketers run day to day.',
+          'It varies with your starting point, market and budget. Search work usually takes months, not days.',
+      },
+      {
+        question: 'Who owns my accounts?',
+        answer:
+          'You do. We work with the access you grant.',
       },
     ],
     image: '/images/work-marketing.jpg',
     imageAlt:
       'Editorial lookbook spreads laid asymmetrically on warm ivory concrete with natural leaf shadows.',
     seo: {
-      title: 'Arc Marketing — Digital Marketing & Social Media',
+      title: 'Social Media & Digital Marketing Agency Nigeria',
       description:
-        'Strategic digital marketing, SEO planning, editorial social media management, and campaign creative from Emerald Arc Creative.',
+        'Social media management, SEO, content planning and campaigns that help your business communicate consistently.',
     },
   },
   {
     slug: 'content-motion',
     number: '05',
     division: 'Arc Motion',
-    name: 'Video, Content & Motion',
-    headline: 'Purposeful movement that sharpens how your brand speaks.',
+    name: 'Content and motion',
+    headline: 'Video editing and motion graphics that move your message',
     shortDescription:
-      'Editorial video editing, brand showreels, product visual storytelling, and restrained motion graphics engineered for modern screens.',
+      'Video, animation and written content that brings your message to life.',
     intro:
-      'Thoughtful motion communicates craft in seconds. Arc Motion handles video editing, pacing, typographic animation, and short-form content production so your brand carries the same visual authority in motion as it does in print and on the web.',
+      'We turn ideas and raw footage into content that is clear, well paced and made for the platform where people will watch it.',
+    problemTitle: 'Built for where people watch',
+    problemStatement:
+      'Our core service is editing and motion — shaping short-form clips, YouTube videos, podcasts, explainers, and written storytelling so every piece earns attention.',
+    ctaLabel: 'Create with us',
     outcomes: [
-      'Crisp, platform-adapted video assets ready for web, social, and pitches',
-      'Restrained motion graphics anchored directly in your identity guidelines',
-      'Cohesive visual pacing that earns attention without loud gimmicks',
-      'Lightweight web-ready exports protecting page speed and clarity',
+      'Clear, well-paced video tailored to each platform format',
+      'Reusable motion graphics aligned to your visual identity',
+      'Long recordings repurposed into multiple short clips and captions',
+      'Consistent creative direction across scripts, copy, and edits',
     ],
     deliverables: [
       {
-        title: 'Brand Films & Edit Direction',
+        title: 'Reels, TikTok & YouTube editing',
         description:
-          'Narrative pacing, colour grading direction, sound balancing, and crisp finishing cuts.',
+          'Short-form and long-form edits shaped for clarity, pacing, and platform framing.',
       },
       {
-        title: 'Motion Identity Systems',
+        title: 'Promo, product & ad videos',
         description:
-          'Logo stings, typographic title cards, lower thirds, and transition rules built for reuse.',
+          'Promotional, product, advertising, and explainer videos built around your message.',
       },
       {
-        title: 'Product & Launch Clips',
+        title: 'Podcast editing & repurposing',
         description:
-          'Clean feature showcases, UI walkthrough animations, and editorial campaign teasers.',
+          'Clean episode edits plus clipped highlights, captions, and graphics from one recording.',
       },
       {
-        title: 'Social Cutdowns & Formatting',
+        title: 'Logo & text animation',
         description:
-          'Purpose-framed deliverables optimised for 16:9 web headers, 4:5 feeds, and 9:16 stories.',
+          'Restrained logo animations, kinetic titles, and lower thirds ready for reuse.',
+      },
+      {
+        title: 'Animated explainers & digital ads',
+        description:
+          'Motion graphics that simplify ideas and support campaigns across web and social.',
+      },
+      {
+        title: 'Content direction & copywriting',
+        description:
+          'Ideas, calendars, creative direction, captions, copywriting, and brand storytelling.',
       },
     ],
     processHighlights: [
       {
         step: '01',
-        title: 'Script & Storyboard',
+        title: 'Direction and structure',
         detail:
-          'Key frames, message rhythm, and format requirements aligned before editing begins.',
+          'Agree ideas, formats, and narrative flow before editing begins.',
       },
       {
         step: '02',
-        title: 'Edit & Motion Craft',
+        title: 'Edit and animate',
         detail:
-          'Typography, pacing, sound cues, and colour grading shaped into one unified cut.',
+          'Combine footage, pacing, typography, motion, and captions into one cohesive piece.',
       },
       {
         step: '03',
-        title: 'Multi-Format Delivery',
+        title: 'Review and export',
         detail:
-          'Web-optimised, broadcast, and social-ready exports accompanied by reusable motion templates.',
+          'Refine within agreed revisions and deliver platform-ready files.',
       },
     ],
     idealFor: [
-      'Brands elevating website hero sections and launch campaigns',
-      'Product companies explaining complex offerings clearly',
-      'Teams turning raw footage into refined, on-brand edits',
+      'Brands turning raw footage or podcasts into steady content',
+      'Companies explaining products through clear video and motion',
+      'Teams needing consistent short-form and YouTube editing',
     ],
     faqs: [
       {
-        question: 'Can you edit footage we already filmed in-house?',
+        question: 'Do you film as well as edit?',
         answer:
-          'Yes. Many engagements involve taking raw interviews, product clips, or event footage and shaping them into polished, brand-aligned edits.',
+          'Our core service is editing and motion. Ask us about filming for your project.',
       },
       {
-        question: 'Will motion assets slow down our website?',
+        question: 'Can one video become several pieces?',
         answer:
-          'We deliver properly compressed web formats alongside static poster frames and always respect reduced-motion accessibility preferences.',
+          'Yes. A long recording can often supply short clips, captions and graphics.',
+      },
+      {
+        question: 'How many revisions are included?',
+        answer:
+          'The number is stated in your proposal.',
       },
     ],
     image: '/images/work-motion.jpg',
     imageAlt:
       'Fluted glass prism refracting warm gold light against a deep emerald velvet studio backdrop.',
     seo: {
-      title: 'Arc Motion — Video Editing, Content & Motion Graphics',
+      title: 'Video Editing & Motion Graphics Agency | Emerald Arc',
       description:
-        'Editorial video editing, motion identity systems, product clips, and social cutdowns from Emerald Arc Creative.',
+        'Short-form video, YouTube editing, explainers, product videos, podcasts and motion graphics for businesses and brands.',
     },
   },
 ];
@@ -669,162 +732,281 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
   },
 ];
 
-export const PROCESS_STAGES: ProcessStage[] = [
+export const HOME_PROCESS_STEPS = [
   {
     number: '01',
-    title: 'Discovery & Alignment',
-    durationNote: 'Week 1',
-    summary:
-      'We begin by listening closely — unpacking your commercial objectives, audience realities, current friction points, and constraints.',
-    details: [
-      'Structured kickoff conversation and written brief review',
-      'Audit of existing brand assets, website, or product flows',
-      'Alignment on scope, decision makers, milestones, and deliverables',
-    ],
-    outputs: ['Project brief confirmation', 'Sitemap or creative scope', 'Schedule & checkpoints'],
+    title: 'Discover',
+    summary: 'Learn your goals, audience, and constraints before planning.',
   },
   {
     number: '02',
-    title: 'Strategy & Direction',
-    durationNote: 'Week 1–2',
-    summary:
-      'Before pixels or code, we define the structure: positioning, messaging hierarchy, user journeys, and technical architecture.',
-    details: [
-      'Information architecture and page-level content planning',
-      'Creative territory exploration grounded in audience clarity',
-      'Technical stack, CMS schema, and integration boundary decisions',
-    ],
-    outputs: ['Approved creative direction', 'Structural wireframes / flows', 'Technical specification'],
+    title: 'Plan',
+    summary: 'Agree scope, timeline, deliverables, and roles clearly in writing.',
   },
   {
     number: '03',
-    title: 'Design & Craft',
-    durationNote: 'Weeks 2–4',
-    summary:
-      'Your brand, interface, and content take shape inside one coordinated studio — ensuring typography, imagery, and interaction agree with one another.',
-    details: [
-      'Responsive desktop, tablet, and mobile interface compositions',
-      'Identity systems, guidelines, campaign assets, or motion cuts',
-      'Focused feedback rounds tied to clear decision checkpoints',
-    ],
-    outputs: ['High-fidelity designs', 'Interactive prototype', 'Asset & style specifications'],
+    title: 'Create',
+    summary: 'Design, write, build, and produce across coordinated disciplines.',
   },
   {
     number: '04',
-    title: 'Engineering & Production',
-    durationNote: 'Weeks 4–6',
-    summary:
-      'Approved work moves into clean, maintainable production — combining semantic code, validated forms, SEO fundamentals, and accessibility checks.',
-    details: [
-      'Modular Next.js / TypeScript implementation with responsive layouts',
-      'Server-side validation, spam protection, and CMS integration setup',
-      'Cross-device testing, contrast review, and Core Web Vitals checks',
-    ],
-    outputs: ['Production-ready build', 'SEO & metadata verification', 'QA checklist review'],
+    title: 'Check',
+    summary: 'Test, review internally, and gather consolidated client feedback.',
   },
   {
     number: '05',
-    title: 'Launch & Stewardship',
-    durationNote: 'Handover & beyond',
-    summary:
-      'We launch carefully, transfer full documentation and ownership, and remain available when you need ongoing refinement or campaign support.',
-    details: [
-      'Final redirect, robots, sitemap, and environment configuration checks',
-      'Clear handover guide covering editing, forms, and future expansion',
-      'Optional retainer partnerships across marketing, motion, and web updates',
-    ],
-    outputs: ['Launch sign-off', 'Documentation & asset pack', 'Optional ongoing support plan'],
+    title: 'Deliver',
+    summary: 'Hand over finished assets, documentation, and follow-up support.',
+  },
+];
+
+export const PROCESS_STAGES: ProcessStage[] = [
+  {
+    number: '01',
+    title: 'Discovery',
+    durationNote: 'Stage 01',
+    summary: 'Learn your goals and constraints.',
+    whatWeDo: 'Learn your goals and constraints',
+    whatYouDo: 'Share your challenge',
+    details: ['Understand business objectives, audience, and timeline constraints'],
+    outputs: ['Discovery notes & alignment'],
+  },
+  {
+    number: '02',
+    title: 'Planning',
+    durationNote: 'Stage 02',
+    summary: 'Define scope, timeline and roles.',
+    whatWeDo: 'Define scope, timeline and roles',
+    whatYouDo: 'Confirm priorities',
+    details: ['Map deliverables, milestones, and decision makers'],
+    outputs: ['Draft scope & project plan'],
+  },
+  {
+    number: '03',
+    title: 'Agreement',
+    durationNote: 'Stage 03',
+    summary: 'Send proposal, price and terms.',
+    whatWeDo: 'Send proposal, price and terms',
+    whatYouDo: 'Approve in writing and pay the deposit',
+    details: ['Confirm revision limits, ownership terms, and payment schedule'],
+    outputs: ['Signed proposal & deposit'],
+  },
+  {
+    number: '04',
+    title: 'Onboarding',
+    durationNote: 'Stage 04',
+    summary: 'Set up the project workspace and kickoff.',
+    whatWeDo: 'Set up the project',
+    whatYouDo: 'Provide files and access',
+    details: ['Collect brand assets, copy, credentials, and references'],
+    outputs: ['Ready-to-start workspace'],
+  },
+  {
+    number: '05',
+    title: 'Execution',
+    durationNote: 'Stage 05',
+    summary: 'Create and build against the agreed plan.',
+    whatWeDo: 'Create and build',
+    whatYouDo: 'Answer questions promptly',
+    details: ['Design, development, marketing, or motion production'],
+    outputs: ['Work-in-progress deliverables'],
+  },
+  {
+    number: '06',
+    title: 'Quality check',
+    durationNote: 'Stage 06',
+    summary: 'Test and review internally before presentation.',
+    whatWeDo: 'Test and review internally',
+    whatYouDo: 'Nothing yet',
+    details: ['Internal QA, responsive testing, and polish review'],
+    outputs: ['QA-checked draft'],
+  },
+  {
+    number: '07',
+    title: 'Client review',
+    durationNote: 'Stage 07',
+    summary: 'Present the work clearly for structured review.',
+    whatWeDo: 'Present the work',
+    whatYouDo: 'Send consolidated feedback',
+    details: ['Walk through key decisions and capture clear feedback'],
+    outputs: ['Consolidated feedback list'],
+  },
+  {
+    number: '08',
+    title: 'Revisions',
+    durationNote: 'Stage 08',
+    summary: 'Make agreed changes within the proposal limit.',
+    whatWeDo: 'Make agreed changes',
+    whatYouDo: 'Confirm them',
+    details: ['Refine work according to approved scope and revision rounds'],
+    outputs: ['Approved final version'],
+  },
+  {
+    number: '09',
+    title: 'Delivery',
+    durationNote: 'Stage 09',
+    summary: 'Hand over files and notes upon final approval.',
+    whatWeDo: 'Hand over files and notes',
+    whatYouDo: 'Approve and settle the balance',
+    details: ['Release final assets, handover documentation, and access'],
+    outputs: ['Master files & handover notes'],
+  },
+  {
+    number: '10',
+    title: 'Follow-up',
+    durationNote: 'Stage 10',
+    summary: 'Check in and advise after launch.',
+    whatWeDo: 'Check in and advise',
+    whatYouDo: 'Tell us how it went',
+    details: ['Gather feedback and discuss optional ongoing support'],
+    outputs: ['Post-launch check-in'],
   },
 ];
 
 export const WHY_EMERALD_ARC = [
   {
     number: '01',
-    title: 'One connected direction',
+    title: 'Creativity meets technology.',
     description:
-      'Brand, UX, engineering, marketing, and motion sit inside one coordinated studio so nothing gets lost in translation between separate vendors.',
+      'How something looks and how it works are planned together.',
   },
   {
     number: '02',
-    title: 'Editorial craft with engineering discipline',
+    title: 'Flexible by design.',
     description:
-      'A refined visual system means little if it loads slowly or breaks on mobile. We treat typography, performance, and maintainability with equal seriousness.',
+      'Start with one project, combine services or work with us every month.',
   },
   {
     number: '03',
-    title: 'Commercial clarity over trend chasing',
+    title: 'Clear from the start.',
     description:
-      'Every layout, headline, and interaction serves a clear purpose: helping qualified buyers understand your value and feel confident reaching out.',
+      'Scope, price, timeline and revisions are agreed before work begins.',
   },
   {
     number: '04',
-    title: 'Transparent scope and honest reporting',
+    title: 'Built around your objective.',
     description:
-      'Clear deliverables, straightforward communication, and realistic expectations — with zero inflated metrics, hidden retainers, or black-box handovers.',
+      'Every decision should have a purpose you can understand.',
   },
 ];
 
 export const INDUSTRIES_SERVED = [
+  { name: 'Technology and SaaS', detail: 'Product teams, platforms, and digital startups.' },
+  { name: 'Real estate', detail: 'Developers, agencies, and property brands.' },
+  { name: 'Professional services', detail: 'Advisory firms, consultants, and legal practices.' },
+  { name: 'Education', detail: 'Schools, academies, and learning platforms.' },
+  { name: 'Hospitality', detail: 'Hotels, dining, venues, and travel brands.' },
+  { name: 'Fashion and lifestyle', detail: 'Independent labels and visual consumer brands.' },
+  { name: 'Health and wellness', detail: 'Clinics, practices, and wellbeing businesses.' },
+  { name: 'E-commerce', detail: 'Online stores and direct-to-consumer brands.' },
+  { name: 'Personal brands', detail: 'Consultants and founders building authority.' },
+];
+
+export const SERVICES_OVERVIEW_FAQS: FaqItem[] = [
   {
-    name: 'Architecture & Built Environment',
-    detail: 'Studios, developers, interior practices, and material suppliers.',
+    question: 'Can I hire you for just one service?',
+    answer: 'Yes. Many needs start with a single project.',
   },
   {
-    name: 'Professional & Advisory Services',
-    detail: 'Consultancies, legal firms, financial advisors, and specialist agencies.',
+    question: 'How much will it cost?',
+    answer:
+      'It depends on scope, complexity and timing. We give you a written quote after discovery.',
   },
   {
-    name: 'Technology & Digital Products',
-    detail: 'B2B software teams, SaaS startups, and engineering-led platforms.',
-  },
-  {
-    name: 'Design-Led Retail & Hospitality',
-    detail: 'Independent makers, boutique venues, and considered consumer brands.',
-  },
-  {
-    name: 'Health, Education & Cultural Organisations',
-    detail: 'Accessible digital experiences built for clarity and lasting trust.',
-  },
-  {
-    name: 'Agency White-Label Partners',
-    detail: 'Creative directors and studios seeking dependable overflow delivery.',
+    question: 'Do you work outside Nigeria?',
+    answer:
+      'Yes. We work remotely with businesses in other markets, using email and video calls.',
   },
 ];
 
 export const HOMEPAGE_FAQS: FaqItem[] = [
   {
-    question: 'Do we need to hire all five Arc divisions at once?',
-    answer:
-      'No. You can engage a single division — such as Arc Identity for a rebrand or Arc Digital for a website build — or combine divisions when you want one cohesive team guiding strategy through launch.',
+    question: 'Can I hire you for just one service?',
+    answer: 'Yes. Many needs start with a single project.',
   },
   {
-    question: 'How are projects scoped and priced?',
+    question: 'How much will it cost?',
     answer:
-      'Every engagement is scoped against clear deliverables, decision checkpoints, and realistic timelines. After reviewing your brief through our Start a Project form, we prepare a transparent written proposal with no surprise add-ons.',
+      'It depends on scope, complexity and timing. We give you a written quote after discovery.',
   },
   {
-    question: 'Can you work with our existing copy, branding, or development team?',
+    question: 'Do you work outside Nigeria?',
     answer:
-      'Yes. We regularly collaborate alongside internal founders, marketers, and engineers, slotting cleanly into existing workflows or handling specific stages end to end.',
+      'Yes. We work remotely with businesses in other markets, using email and video calls.',
   },
   {
     question: 'Are the portfolio pieces shown on this site client work or concepts?',
     answer:
-      'Every project is clearly labelled. Where a piece is an internal concept study created to demonstrate our direction and engineering standards, we explicitly disclose that on both the portfolio card and case study page.',
+      'Every project is clearly labelled. Self-initiated concepts are explicitly marked so you always know what is a client project and what is a concept study.',
   },
   {
-    question: 'How do we start a conversation about a project?',
+    question: 'How do we get started?',
     answer:
-      'Complete our four-step enquiry brief on the Start a Project page, or send a short note through Contact. We respond with honest feedback on fit, scope, and suggested next steps.',
+      'Tell us about your project in four short steps through our Start a project form, or send a brief message on Contact.',
   },
 ];
 
 export const INSIGHT_ARTICLES: InsightArticle[] = [
   {
+    slug: 'website-checklist-for-small-businesses',
+    title: 'A small business website checklist: 7 things to get right',
+    category: 'Websites',
+    publishedAt: '2026-12-01',
+    readTime: '4 min read',
+    excerpt:
+      'Check your small business website for clear messaging, mobile use, speed, trust signals and easy contact.',
+    authorRole: 'Emerald Arc Editorial',
+    sections: [
+      {
+        heading: '1. Say what you do immediately.',
+        paragraphs: [
+          'A visitor should understand your offer, who it is for and what to do next from the first screen. Replace vague slogans with plain words.',
+        ],
+      },
+      {
+        heading: '2. Design for phones.',
+        paragraphs: [
+          'Open every page on a real phone. Text should be readable without zooming, and buttons easy to tap.',
+        ],
+      },
+      {
+        heading: '3. Keep it fast.',
+        paragraphs: [
+          'Compress images and remove features nobody uses. Test on mobile data, not only office Wi-Fi. Google’s PageSpeed Insights can point out problems.',
+        ],
+      },
+      {
+        heading: '4. Give each service its own page.',
+        paragraphs: [
+          'One page per service helps visitors find answers and gives search engines a clear subject.',
+        ],
+      },
+      {
+        heading: '5. Show honest proof.',
+        paragraphs: [
+          'Use real work, real photographs and testimonials you have permission to publish.',
+        ],
+      },
+      {
+        heading: '6. Make contact easy.',
+        paragraphs: [
+          'Put contact options where people expect them, keep forms short and test them regularly.',
+        ],
+      },
+      {
+        heading: '7. Look after it.',
+        paragraphs: [
+          'Update information, renew your domain, keep software patched and check which pages bring enquiries.',
+        ],
+      },
+    ],
+    takeaway: 'Need a second opinion? Talk to us about your website.',
+  },
+  {
     slug: 'why-fragmented-vendors-dilute-brand-trust',
     title: 'Why fragmented vendors quietly dilute brand trust',
-    category: 'Brand Strategy',
-    publishedAt: '2026-03-14',
+    category: 'Branding',
+    publishedAt: '2026-11-14',
     readTime: '5 min read',
     excerpt:
       'When identity, website, copy, and social campaigns are built in isolation, buyers feel the seams long before they read your credentials.',
@@ -849,12 +1031,6 @@ export const INSIGHT_ARTICLES: InsightArticle[] = [
           'Campaign creative anchored in the exact landing page the visitor reaches.',
         ],
       },
-      {
-        heading: 'Building in connected stages',
-        paragraphs: [
-          'Combining strategy, design, and engineering under one roof reduces rework and protects momentum — especially during launches where timing and clarity matter most.',
-        ],
-      },
     ],
     takeaway:
       'Treat your identity, website, content, and motion as one interconnected system rather than disconnected line items.',
@@ -862,8 +1038,8 @@ export const INSIGHT_ARTICLES: InsightArticle[] = [
   {
     slug: 'editorial-restraint-in-modern-web-design',
     title: 'Editorial restraint: designing agency websites that stay credible',
-    category: 'UI/UX & Web',
-    publishedAt: '2026-02-22',
+    category: 'Design',
+    publishedAt: '2026-10-22',
     readTime: '4 min read',
     excerpt:
       'Why clear typography, balanced negative space, and honest structure outlast decorative gradients and short-lived visual trends.',
@@ -892,94 +1068,67 @@ export const INSIGHT_ARTICLES: InsightArticle[] = [
     takeaway:
       'Every visual element on a commercial website should either clarify the message, support navigation, or guide an honest decision.',
   },
-  {
-    slug: 'preparing-a-useful-project-brief',
-    title: 'How to prepare a project brief that saves weeks of back-and-forth',
-    category: 'Process',
-    publishedAt: '2026-01-30',
-    readTime: '6 min read',
-    excerpt:
-      'You do not need a forty-page RFP to start well. Five clear answers give creative and technical teams everything needed to quote accurately.',
-    authorRole: 'Emerald Arc Editorial',
-    sections: [
-      {
-        heading: 'Start with the problem, not a checklist of features',
-        paragraphs: [
-          'The most productive kickoff conversations focus on what needs to change for your business — whether that is sharpening positioning, simplifying enquiries, or unifying multiple services under one roof.',
-        ],
-      },
-      {
-        heading: 'Five details that make scoping straightforward',
-        paragraphs: [
-          'Sharing concise answers to the points below allows an agency to respond with realistic guidance instead of vague ranges.',
-        ],
-        bullets: [
-          'Primary business objective and what a successful launch looks like.',
-          'Who your buyers are and what questions they ask before enquiring.',
-          'Which divisions or capabilities are definitely in scope today.',
-          'Honest timing constraints, such as events, funding milestones, or seasons.',
-          'An indicative budget band so proposals match real commercial scale.',
-        ],
-      },
-    ],
-    takeaway:
-      'A clear one-page brief beats a vague wishlist every time — it protects your budget, schedule, and creative outcome.',
-  },
 ];
 
-export const PACKAGES: PackageTier[] = [
+export const PACKAGE_AREAS = [
   {
     number: '01',
-    name: 'Foundation Sprint',
-    audience: 'Early-stage ventures and focused refreshes',
-    summary:
-      'Clarify how your business looks and speaks online with a tight, foundational scope designed for confident launch readiness.',
-    divisionsIncluded: ['Arc Identity', 'Arc Experience'],
-    scope: [
-      'Core visual identity or system refinement',
-      'Typography, palette, and digital usage rules',
-      'Single key landing page UX and visual direction',
-      'Structured handover kit for immediate use',
+    area: 'Brand',
+    href: '/start-a-project?service=brand-identity',
+    tiers: [
+      { name: 'Starter', detail: 'logo, colour, type, basic identity.' },
+      { name: 'Identity', detail: 'logo system, guidelines, graphics, selected materials.' },
+      { name: 'Complete', detail: 'discovery, positioning, identity, guidelines, collateral.' },
     ],
-    engagementFormat: 'Fixed-scope project · Quoted after discovery',
-    ctaLabel: 'Discuss Foundation Sprint',
-    ctaHref: '/start-a-project',
   },
   {
     number: '02',
-    name: 'Digital Flagship',
-    audience: 'Established brands building a commercial web presence',
-    summary:
-      'A connected brand, UX, and engineering engagement delivering a fast, maintainable multi-page website built to convert enquiries.',
-    divisionsIncluded: ['Arc Identity', 'Arc Experience', 'Arc Digital'],
-    scope: [
-      'Brand alignment and editorial web direction',
-      'Responsive multi-page UI/UX design across breakpoints',
-      'Custom Next.js build with CMS-ready content structure',
-      'Validated forms, SEO metadata, and WCAG 2.2 AA baseline',
+    area: 'Website',
+    href: '/start-a-project?service=web-development',
+    tiers: [
+      { name: 'Landing page', detail: 'one responsive page and contact.' },
+      { name: 'Business', detail: 'multiple pages, forms, basic SEO.' },
+      { name: 'E-commerce', detail: 'catalogue, cart, checkout, orders.' },
+      { name: 'Custom', detail: 'applications and integrations.' },
     ],
-    engagementFormat: 'Phased milestone engagement · Quoted after scoping',
-    ctaLabel: 'Discuss Digital Flagship',
-    ctaHref: '/start-a-project',
   },
   {
     number: '03',
-    name: 'Connected Studio Partner',
-    audience: 'Growing teams needing ongoing creative and technical momentum',
-    summary:
-      'Dedicated multidisciplinary capacity across web updates, campaign creative, social direction, and motion assets under one roof.',
-    divisionsIncluded: ['Arc Digital', 'Arc Marketing', 'Arc Motion'],
-    scope: [
-      'Monthly priority roadmap across agreed divisions',
-      'Ongoing website enhancements and landing page builds',
-      'Campaign creative, content planning, and social templates',
-      'Video cutdowns and reusable motion assets',
+    area: 'Social',
+    href: '/start-a-project?service=digital-marketing',
+    tiers: [
+      { name: 'Starter', detail: 'planning, graphics, captions, scheduling.' },
+      { name: 'Growth', detail: 'adds calendar, short videos, publishing, reporting.' },
+      { name: 'Complete', detail: 'adds strategy, account and community management.' },
     ],
-    engagementFormat: 'Flexible retainer · Tailored to cadence',
-    ctaLabel: 'Enquire About Partnership',
-    ctaHref: '/start-a-project',
+  },
+  {
+    number: '04',
+    area: 'Design',
+    href: '/start-a-project?service=ui-ux-design',
+    tiers: [
+      {
+        name: 'Flexible options',
+        detail:
+          'Single projects, monthly bundles, social subscriptions, corporate and campaign materials.',
+      },
+    ],
+  },
+  {
+    number: '05',
+    area: 'Video',
+    href: '/start-a-project?service=content-motion',
+    tiers: [
+      {
+        name: 'Flexible options',
+        detail:
+          'Short-form bundles, YouTube editing, promos, monthly editing, motion graphics.',
+      },
+    ],
   },
 ];
+
+export const PACKAGES: PackageTier[] = [];
 
 /**
  * Populate strictly with verified, attributable client testimonials.

@@ -20,9 +20,10 @@ export function buildMetadata({
 }: PageMetadataOptions): Metadata {
   const normalizedPath = path.startsWith('/') ? path : `/${path}`;
   const canonicalUrl = `${SITE_CONFIG.siteUrl}${normalizedPath === '/' ? '' : normalizedPath}`;
-  const fullTitle = title.includes(SITE_CONFIG.name)
-    ? title
-    : `${title} — ${SITE_CONFIG.name}`;
+  const fullTitle =
+    title.includes(SITE_CONFIG.shortName) || title.includes(SITE_CONFIG.name)
+      ? title
+      : `${title} | ${SITE_CONFIG.shortName}`;
 
   return {
     title: fullTitle,

@@ -5,9 +5,9 @@ import { CtaBand, PageHero } from '@/components/editorial-blocks';
 import { ActionLinkButton } from '@/components/ui-primitives';
 
 export const metadata: Metadata = buildMetadata({
-  title: 'Process — Emerald Arc Creative',
+  title: 'Our Design and Development Process | Emerald Arc',
   description:
-    'How Emerald Arc Creative takes projects from initial discovery and strategy through design, engineering, and launch.',
+    'See how Emerald Arc takes a project from discovery to delivery with clear scope, feedback and quality checks.',
   path: '/process',
 });
 
@@ -27,78 +27,97 @@ export default function ProcessPage() {
       />
 
       <PageHero
-        eyebrow="How we work"
-        title="A clear five-stage process built for steady momentum."
-        description="Strong outcomes come from sharp decisions made in the right order. Every engagement follows structured milestones so stakeholders know exactly what is being approved at each turn."
+        eyebrow="Process"
+        title="Clear from brief to delivery"
+        description="Good work needs a clear path. Here is what happens and what we need from you."
         breadcrumbs={[
           { label: 'Home', href: '/' },
           { label: 'Process' },
         ]}
         actions={
           <ActionLinkButton href="/start-a-project" variant="primary-light" showArrow>
-            Start a Project
+            Start with discovery
           </ActionLinkButton>
         }
       />
 
-      <section className="bg-[#E9E7DE] py-20 md:py-24">
-        <div className="ea-container divide-y divide-[#102A25]/16">
-          {PROCESS_STAGES.map((stage) => (
-            <div
-              key={stage.number}
-              className="grid grid-cols-1 gap-8 py-14 first:pt-0 lg:grid-cols-12 lg:gap-12"
-            >
-              <div className="lg:col-span-4">
-                <p className="ea-num text-xs font-medium tracking-[0.06em] text-[#3F4B44]">
-                  Stage {stage.number} · {stage.durationNote}
-                </p>
-                <h2 className="mt-3 font-display text-3xl font-medium leading-[1.15] tracking-[-0.025em] text-[#102A25]">
-                  {stage.title}
-                </h2>
-                <p className="mt-4 text-sm leading-[1.7] text-[#202923]/84">
-                  {stage.summary}
-                </p>
-              </div>
+      <section className="border-b border-[#102A25]/12 bg-[#E9E7DE] py-14 md:py-24 dark:border-[#E9E7DE]/12 dark:bg-[#091916]">
+        <div className="ea-container">
+          <div className="hidden grid-cols-12 gap-8 border-b border-[#102A25]/25 pb-4 text-xs font-medium tracking-[0.06em] text-[#3F4B44] md:grid dark:border-[#E9E7DE]/20 dark:text-[#B9D6B8]/85">
+            <div className="col-span-4">Stage</div>
+            <div className="col-span-4">What we do</div>
+            <div className="col-span-4">What you do</div>
+          </div>
 
-              <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:col-span-7 lg:col-start-6">
-                <div className="border-t border-[#102A25]/16 pt-4">
-                  <h3 className="text-xs font-medium tracking-[0.05em] text-[#3F4B44]">
-                    Key activities
-                  </h3>
-                  <ul className="mt-4 space-y-2.5 text-sm leading-[1.65] text-[#202923]">
-                    {stage.details.map((item) => (
-                      <li key={item} className="flex items-start gap-2.5">
-                        <span
-                          aria-hidden="true"
-                          className="mt-2 h-1 w-1 shrink-0 bg-[#102A25]"
-                        />
-                        <span>{item}</span>
-                      </li>
-                    ))}
-                  </ul>
+          <div className="divide-y divide-[#102A25]/14 border-b border-[#102A25]/14 dark:divide-[#E9E7DE]/14 dark:border-[#E9E7DE]/14">
+            {PROCESS_STAGES.map((stage) => (
+              <div
+                key={stage.number}
+                className="grid grid-cols-1 gap-3.5 py-5 sm:gap-4 sm:py-6 md:grid-cols-12 md:items-baseline md:gap-8"
+              >
+                <div className="md:col-span-4">
+                  <p className="font-display text-xl font-medium tracking-[-0.015em] text-[#102A25] dark:text-[#E9E7DE]">
+                    <span className="ea-num mr-3 text-xs font-medium text-[#3F4B44] dark:text-[#C5A46D]">
+                      {stage.number}
+                    </span>
+                    {stage.title}
+                  </p>
                 </div>
 
-                <div className="border-t border-[#102A25]/16 pt-4">
-                  <h3 className="text-xs font-medium tracking-[0.05em] text-[#3F4B44]">
-                    Tangible outputs
-                  </h3>
-                  <ul className="mt-4 space-y-2.5 text-sm font-medium leading-[1.65] text-[#102A25]">
-                    {stage.outputs.map((output) => (
-                      <li key={output}>{output}</li>
-                    ))}
-                  </ul>
+                <div className="md:col-span-4">
+                  <p className="mb-1 text-[11px] font-medium text-[#3F4B44] md:hidden dark:text-[#B9D6B8]/80">
+                    What we do
+                  </p>
+                  <p className="text-sm leading-[1.65] text-[#202923] dark:text-[#E9E7DE]/82">
+                    {stage.whatWeDo}
+                  </p>
+                </div>
+
+                <div className="md:col-span-4">
+                  <p className="mb-1 text-[11px] font-medium text-[#3F4B44] md:hidden dark:text-[#B9D6B8]/80">
+                    What you do
+                  </p>
+                  <p className="text-sm leading-[1.65] text-[#102A25] dark:text-[#E9E7DE]">
+                    {stage.whatYouDo}
+                  </p>
                 </div>
               </div>
+            ))}
+          </div>
+
+          <div className="mt-10 grid grid-cols-1 gap-7 border-t border-[#102A25]/18 pt-7 md:mt-14 md:grid-cols-3 md:gap-8 md:pt-8 dark:border-[#E9E7DE]/16">
+            <div>
+              <h2 className="text-xs font-medium tracking-[0.06em] text-[#3F4B44] dark:text-[#B9D6B8]/85">
+                Deposits
+              </h2>
+              <p className="mt-2.5 text-sm leading-[1.68] text-[#202923]/86 dark:text-[#E9E7DE]/80">
+                Project work begins once the proposal is approved in writing and
+                the agreed deposit is settled.
+              </p>
             </div>
-          ))}
+            <div>
+              <h2 className="text-xs font-medium tracking-[0.06em] text-[#3F4B44] dark:text-[#B9D6B8]/85">
+                Revisions
+              </h2>
+              <p className="mt-2.5 text-sm leading-[1.68] text-[#202923]/86 dark:text-[#E9E7DE]/80">
+                The number of revision rounds included is stated clearly in your
+                written proposal before work starts.
+              </p>
+            </div>
+            <div>
+              <h2 className="text-xs font-medium tracking-[0.06em] text-[#3F4B44] dark:text-[#B9D6B8]/85">
+                Scope changes
+              </h2>
+              <p className="mt-2.5 text-sm leading-[1.68] text-[#202923]/86 dark:text-[#E9E7DE]/80">
+                Changes outside the agreed scope are priced and approved before
+                we start them.
+              </p>
+            </div>
+          </div>
         </div>
       </section>
 
-      <CtaBand
-        eyebrow="Typical pacing"
-        title="Timelines flex to fit your scope and internal review speed."
-        description="A focused identity sprint or UX audit runs shorter; a multi-division brand and web flagship spans several structured milestones. Every proposal confirms dates upfront."
-      />
+      <CtaBand primaryLabel="Start with discovery" />
     </>
   );
 }

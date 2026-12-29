@@ -9,6 +9,7 @@ import {
   extractFieldErrors,
 } from '@/lib/validation';
 import type { FormApiStatus } from '@/lib/types';
+import { SITE_CONFIG } from '@/lib/config';
 import {
   FieldError,
   FieldLabel,
@@ -72,7 +73,7 @@ export function ContactForm() {
     } catch {
       setApiStatus({
         status: 'error',
-        message: 'A network error interrupted submission. Please try again.',
+        message: `Your message did not send. Please try again or email ${SITE_CONFIG.contactEmail}.`,
       });
     } finally {
       setSubmitting(false);
@@ -168,19 +169,19 @@ export function ContactForm() {
       </div>
 
       <div>
-        <label className="flex cursor-pointer items-start gap-3 text-sm leading-relaxed text-[#202923]">
+        <label className="flex cursor-pointer items-start gap-3 text-sm leading-relaxed text-[#202923] dark:text-[#E9E7DE]/84">
           <input
             type="checkbox"
             checked={consent}
             onChange={(e) => setConsent(e.target.checked)}
-            className="mt-1 h-4 w-4 shrink-0 accent-[#102A25]"
+            className="mt-1 h-4 w-4 shrink-0 accent-[#102A25] dark:accent-[#B9D6B8]"
           />
           <span>
             I agree that Emerald Arc Creative may respond to this enquiry in
             accordance with the{' '}
             <Link
               href="/privacy"
-              className="underline underline-offset-4 hover:text-[#102A25]"
+              className="underline underline-offset-4 hover:text-[#102A25] dark:hover:text-[#B9D6B8]"
             >
               Privacy Policy
             </Link>
@@ -193,7 +194,7 @@ export function ContactForm() {
       <button
         type="submit"
         disabled={submitting}
-        className="inline-flex min-h-[48px] items-center justify-center gap-2.5 bg-[#102A25] px-7 py-3 text-sm font-medium text-[#E9E7DE] transition-colors hover:bg-[#1B3D36] disabled:opacity-60"
+        className="inline-flex min-h-[48px] w-full items-center justify-center gap-2.5 bg-[#102A25] px-7 py-3 text-sm font-medium text-[#E9E7DE] transition-colors hover:bg-[#1B3D36] disabled:opacity-60 sm:w-auto dark:bg-[#E9E7DE] dark:text-[#102A25] dark:hover:bg-[#B9D6B8]"
       >
         {submitting ? (
           <>

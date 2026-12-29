@@ -47,20 +47,41 @@ test('validateProjectStep enforces step 1 services and goal', () => {
 
 test('projectEnquirySchema rejects javascript: URLs in websiteUrl', () => {
   const parsed = projectEnquirySchema.safeParse({
-    services: ['Arc Digital — Web & Software Development'],
+    services: ['Arc Digital — Website or software'],
     projectGoal: 'Build a responsive marketing website with CMS support.',
     companyName: 'Test Co',
     sector: 'Architecture',
     websiteUrl: 'javascript:alert(1)',
     companySummary: 'Architectural design and urban planning studio.',
-    budget: '£12,000 – £25,000',
+    currency: 'NGN',
+    budget: '₦4,000,000 – ₦10,000,000',
     timeline: 'Next 1–2 months',
+    idealStartDate: '2027-01-15',
+    deadline: '2027-03-30',
     fullName: 'Daniel Brooks',
     email: 'daniel@example.com',
+    referralSource: 'Referral or word of mouth',
     consent: true,
     website: '',
   });
   assert.equal(parsed.success, false);
+});
+
+test('validateProjectStep accepts Not sure yet and currency metadata', () => {
+  const step1 = validateProjectStep(1, {
+    services: ['Not sure yet'],
+    projectGoal: 'Looking for guidance on updating our brand and website.',
+  });
+  assert.deepEqual(step1, {});
+
+  const step3 = validateProjectStep(3, {
+    currency: 'USD',
+    budget: '$7,500 – $15,000',
+    timeline: 'This quarter',
+    idealStartDate: '2027-02-01',
+    deadline: '2027-05-01',
+  });
+  assert.deepEqual(step3, {});
 });
 
 test('partnerEnquirySchema requires at least one discipline', () => {
